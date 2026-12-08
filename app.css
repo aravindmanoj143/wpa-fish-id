@@ -1,0 +1,27 @@
+/* Additions for the connected app (style.css is the original look, extracted from sample.html) */
+header .net{width:10px;height:10px;border-radius:50%;background:#7C9297;flex:0 0 10px}
+header .net.on{background:#3FCB84}
+
+nav button{position:relative;font-size:11px}
+nav .badge{position:absolute;top:5px;left:calc(50% + 6px);min-width:10px;height:10px;border-radius:5px;background:var(--danger);font-style:normal}
+nav .badge.warn{background:var(--amber)}
+
+/* weather alerts */
+.alert{border-radius:var(--r);padding:13px 14px;margin:0 0 12px;color:#fff;background:var(--teal-d)}
+.alert.warning{background:#A65F00}
+.alert.danger{background:var(--danger)}
+.alert .lv{font-family:var(--disp);text-transform:uppercase;letter-spacing:.14em;font-size:11.5px;font-weight:700;opacity:.92}
+body.mr .alert .lv{font-family:var(--dev);letter-spacing:.03em;text-transform:none;font-size:13px}
+.alert .at{font-family:var(--disp);font-size:22px;font-weight:700;line-height:1.15;margin:3px 0 4px}
+body.mr .alert .at{font-family:var(--dev);font-size:19px}
+.alert .ab{font-size:15.5px;margin:0 0 6px;white-space:pre-line}
+.alert .am{font-size:13px;opacity:.9}
+button.alert{display:block;width:100%;text-align:left;border:0;cursor:pointer}
+.okbox{background:#EAF7EF;border:1px solid #B6DCC5;border-radius:var(--r);padding:14px;margin:0 0 12px;font-size:16px}
+
+/* report */
+.photoprev{margin-top:8px;max-height:180px;border-radius:10px;border:1px solid var(--line)}
+.st{display:inline-block;border-radius:999px;padding:2px 9px;font-size:12.5px;font-weight:700}
+.st.sent{background:#E2F3E9;color:var(--go)}
+.st.wait{background:#FFF1D6;color:#8A5700}
+.field input[type=file]{padding:10px;min-height:auto}

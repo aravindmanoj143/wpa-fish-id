@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#04212B">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Fish ID">
+<title>WPA Schedule I Fish ID / अनुसूची १ मासे ओळख</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<header>
+  <button class="iconbtn" id="backBtn" aria-label="Back" onclick="history.back()">‹</button>
+  <div class="ttl" id="appTitle">WPA Schedule I<small id="appSub">Marine fish ID key</small></div>
+  <span class="net" id="netDot" title="Offline"></span>
+  <button class="iconbtn lang" id="langBtn" onclick="toggleLang()" aria-label="Change language">मराठी</button>
+</header>
+
+<main>
+  <!-- ============ HOME ============ -->
+  <section id="s-home">
+    <div id="homeAlerts"></div>
+    <p class="eyebrow" data-t="home_eyebrow"></p>
+    <h1 data-t="home_h1"></h1>
+    <p class="muted" data-t="home_lead"></p>
+
+    <button class="choice" style="border-color:var(--teal);background:#EAF5F6" onclick="startKey()">
+      <span class="art" id="homeArt"></span>
+      <span class="lbl"><span data-t="home_start"></span><em data-t="home_start_sub"></em></span>
+      <span class="go">›</span>
+    </button>
+
+    <button class="choice" onclick="show('rep')">
+      <span class="art">
+        <svg viewBox="0 0 82 58" aria-hidden="true"><g stroke="#186B45" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="22" y="8" width="38" height="44" rx="4"/><path d="M30 20h22M30 29h22M30 38h12"/><circle cx="57" cy="44" r="9" fill="#fff"/><path d="M57 39v10M52 44h10"/></g></svg>
+      </span>
+      <span class="lbl"><span data-t="home_obs"></span><em data-t="home_obs_sub"></em></span>
+      <span class="go">›</span>
+    </button>
+
+    <button class="choice" onclick="show('wx')">
+      <span class="art">
+        <svg viewBox="0 0 82 58" aria-hidden="true"><g stroke="#D98A0B" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M24 34a10 10 0 0 1 2-19.8A13 13 0 0 1 51 16a9 9 0 0 1 4 18z"/><path d="M38 34l-5 9h7l-4 9"/><path d="M14 48c4-3 8-3 12 0M50 48c4-3 8-3 12 0"/></g></svg>
+      </span>
+      <span class="lbl"><span data-t="home_wx"></span><em data-t="home_wx_sub"></em></span>
+      <span class="go">›</span>
+    </button>
+
+    <button class="choice" onclick="show('list')">
+      <span class="art">
+        <svg viewBox="0 0 82 58" aria-hidden="true"><g stroke="#127E8E" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M14 16h54M14 29h54M14 42h38"/><circle cx="7" cy="16" r="3"/><circle cx="7" cy="29" r="3"/><circle cx="7" cy="42" r="3"/></g></svg>
+      </span>
+      <span class="lbl"><span data-t="home_browse"></span><em data-t="home_browse_sub"></em></span>
+      <span class="go">›</span>
+    </button>
+
+    <button class="choice" onclick="show('law')">
+      <span class="art">
+        <svg viewBox="0 0 82 58" aria-hidden="true"><g stroke="#B4231B" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M41 8v38"/><path d="M20 20h42"/><path d="M20 20l-8 16h16z"/><path d="M62 20l8 16H54z"/><path d="M28 50h26"/></g></svg>
+      </span>
+      <span class="lbl"><span data-t="home_law"></span><em data-t="home_law_sub"></em></span>
+      <span class="go">›</span>
+    </button>
+
+    <div class="card" style="background:#EAF5F6;border-color:#BCD9DD">
+      <p style="margin:0" data-t="home_note"></p>
+    </div>
+    <div id="installBox" class="card hide">
+      <p style="margin:0 0 8px" data-t="install_txt"></p>
+      <button class="btn wide" id="installBtn" data-t="install_btn"></button>
+    </div>
+    <p class="foot" data-t="home_credit"></p>
+  </section>
+
+  <!-- ============ KEY ============ -->
+  <section id="s-key" class="hide">
+    <div class="meter">
+      <b id="mCount">28</b>
+      <span data-t="meter_lbl"></span>
+      <span class="trail" id="mTrail"></span>
+    </div>
+    <p class="qtext" id="qText"></p>
+    <p class="qhint" id="qHint"></p>
+    <div id="qOpts"></div>
+    <div class="btnrow">
+      <button class="btn ghost" onclick="startKey()" data-t="btn_restart"></button>
+      <button class="btn ghost" onclick="show('list')" data-t="btn_alllist"></button>
+    </div>
+  </section>
+
+  <!-- ============ SPECIES ============ -->
+  <section id="s-sp" class="hide"><div id="spBody"></div></section>
+
+  <!-- ============ LIST ============ -->
+  <section id="s-list" class="hide">
+    <p class="eyebrow" data-t="list_eyebrow"></p>
+    <h1 data-t="list_h1"></h1>
+    <input class="search" id="q" oninput="renderList()" placeholder="Search…" aria-label="Search species">
+    <div id="listBody"></div>
+  </section>
+
+  <!-- ============ WEATHER ============ -->
+  <section id="s-wx" class="hide">
+    <p class="eyebrow" data-t="wx_eyebrow"></p>
+    <h1 data-t="wx_h1"></h1>
+    <div id="wxList"></div>
+    <p class="muted" id="wxUpdated"></p>
+    <div class="card" id="pushCard">
+      <h2 style="margin-top:0" data-t="push_h"></h2>
+      <p class="muted" id="pushMsg"></p>
+      <button class="btn wide" id="pushBtn" onclick="togglePush()"></button>
+    </div>
+    <div class="card">
+      <h2 style="margin-top:0" data-t="wx_safety_h"></h2>
+      <ul class="chars" id="wxSafety"></ul>
+    </div>
+  </section>
+
+  <!-- ============ LAW ============ -->
+  <section id="s-law" class="hide">
+    <p class="eyebrow" data-t="law_eyebrow"></p>
+    <h1 data-t="law_h1"></h1>
+    <div class="warnbox" data-t="law_warn"></div>
+    <div class="card">
+      <h2 style="margin-top:0" data-t="law_what_h"></h2>
+      <div data-t="law_what_b"></div>
+    </div>
+    <div class="card">
+      <h2 style="margin-top:0" data-t="law_pen_h"></h2>
+      <table>
+        <tr><th data-t="law_th_off"></th><th data-t="law_th_pen"></th></tr>
+        <tr><td data-t="law_r1a"></td><td data-t="law_r1b"></td></tr>
+        <tr><td data-t="law_r2a"></td><td data-t="law_r2b"></td></tr>
+        <tr><td data-t="law_r3a"></td><td data-t="law_r3b"></td></tr>
+      </table>
+      <p class="foot" data-t="law_pen_foot"></p>
+    </div>
+    <div class="card">
+      <h2 style="margin-top:0" data-t="law_acc_h"></h2>
+      <ol class="steps" id="lawSteps"></ol>
+    </div>
+  </section>
+
+  <!-- ============ REPORT / OBSERVATIONS ============ -->
+  <section id="s-rep" class="hide">
+    <p class="eyebrow" data-t="rep_eyebrow"></p>
+    <h1 data-t="rep_h1"></h1>
+    <div class="card">
+      <h2 style="margin-top:0" data-t="rep_form_h"></h2>
+      <p class="muted" data-t="rep_form_sub2"></p>
+      <div class="field"><label data-t="f_sp"></label><select id="f_sp"></select></div>
+      <div class="field"><label data-t="f_date"></label><input type="datetime-local" id="f_date"></div>
+      <div class="field"><label data-t="f_gear"></label><input id="f_gear" placeholder="—"></div>
+      <div class="field"><label data-t="f_size"></label><input id="f_size" inputmode="decimal" placeholder="—"></div>
+      <div class="field"><label data-t="f_fate"></label><select id="f_fate"></select></div>
+      <div class="field"><label data-t="f_loc"></label><input id="f_loc" placeholder="lat, lon"><button class="btn ghost" style="margin-top:8px" onclick="getGPS()" data-t="f_gps"></button></div>
+      <div class="field">
+        <label data-t="f_photo"></label>
+        <input type="file" id="f_photo" accept="image/*" capture="environment" onchange="pickPhoto(this)">
+        <img id="f_photo_prev" class="photoprev hide" alt="">
+      </div>
+      <div class="field"><label data-t="f_note"></label><textarea id="f_note" rows="2"></textarea></div>
+      <div class="field"><label data-t="f_name"></label><input id="f_name" autocomplete="name" placeholder="—"></div>
+      <div class="field"><label data-t="f_phone"></label><input id="f_phone" type="tel" autocomplete="tel" placeholder="—"></div>
+      <div class="btnrow">
+        <button class="btn" onclick="saveRec()" data-t="f_send"></button>
+      </div>
+      <p id="syncMsg" class="muted" style="margin-top:10px"></p>
+    </div>
+    <div class="card">
+      <h2 style="margin-top:0" data-t="my_recs"></h2>
+      <div id="recList"></div>
+      <div class="btnrow">
+        <button class="btn ghost" onclick="syncNow(true)" data-t="f_retry"></button>
+        <button class="btn ghost" onclick="shareRecs()" data-t="f_share"></button>
+      </div>
+    </div>
+    <h2 data-t="rep_call_h"></h2>
+    <div id="callList"></div>
+    <p class="foot" data-t="rep_foot2"></p>
+  </section>
+</main>
+
+<nav>
+  <button id="n-key" onclick="startKey()">
+    <svg viewBox="0 0 24 24"><path d="M4 12h6M14 12h6"/><circle cx="12" cy="12" r="2.2"/><path d="M12 4v3M12 17v3"/></svg>
+    <span data-t="nav_key"></span>
+  </button>
+  <button id="n-list" onclick="show('list')">
+    <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+    <span data-t="nav_list"></span>
+  </button>
+  <button id="n-wx" onclick="show('wx')">
+    <svg viewBox="0 0 24 24"><path d="M7 16a4 4 0 0 1 .5-8A5.5 5.5 0 0 1 18 9a3.5 3.5 0 0 1 0 7z"/><path d="M12 16l-2 3h3l-2 3"/></svg>
+    <span data-t="nav_wx"></span><i class="badge hide" id="wxBadge"></i>
+  </button>
+  <button id="n-rep" onclick="show('rep')">
+    <svg viewBox="0 0 24 24"><path d="M5 20V5a1 1 0 0 1 1-1h9l-1.5 4L15 12H6"/><path d="M5 20h4"/></svg>
+    <span data-t="nav_rep"></span><i class="badge hide" id="repBadge"></i>
+  </button>
+  <button id="n-law" onclick="show('law')">
+    <svg viewBox="0 0 24 24"><path d="M12 4v15M5 8h14M5 8l-2.5 6h5zM19 8l2.5 6h-5zM8 20h8"/></svg>
+    <span data-t="nav_law"></span>
+  </button>
+</nav>
+
+<script src="config.js"></script>
+<script src="strings.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
