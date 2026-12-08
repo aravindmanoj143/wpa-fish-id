@@ -58,26 +58,29 @@ For real use, switch to `plan: starter`, add a disk mounted at `/var/data`, and 
 
 ## GitHub Pages (free, no server)
 
-The fisher app is published to **https://aravindmanoj143.github.io/wpa-fish-id/** from the `gh-pages` branch.
-After changing code or `seed/` files, republish with `sh scripts/publish-pages.sh` (it builds with `scripts/build-static.js`).
+- **App:** https://aravindmanoj143.github.io/wpa-fish-id/
+- **Admin:** https://aravindmanoj143.github.io/wpa-fish-id/admin/
 
-On GitHub Pages there is no server, so:
-- Identify, species, photos, law and offline use all work.
-- **Weather alerts come from `alerts.json` on the `gh-pages` branch.** To post one, open https://github.com/aravindmanoj143/wpa-fish-id/edit/gh-pages/alerts.json, edit, commit, and the site updates in about 1 minute. Republishing keeps that live file. Format:
-  ```json
-  [
-    {
-      "level": "danger",
-      "area": "Mumbai – Raigad coast",
-      "title_en": "Cyclone warning — do not go to sea",
-      "title_mr": "चक्रीवादळाचा इशारा — समुद्रात जाऊ नका",
-      "body_en": "Boats at sea must return to harbour.",
-      "body_mr": "समुद्रातील नौकांनी बंदरात परत यावे.",
-      "expires_at": "2026-12-10T18:00:00+05:30"
-    }
-  ]
-  ```
-  `level` is `info`, `warning` or `danger`. Expired alerts hide themselves. Set the file back to `[]` to clear all.
-- **Observations stay on the phone.** Fishers send them with "Share all records" (WhatsApp/SMS/email).
-- **Species and contacts** come from `seed/*.json`. Edit those files to change them.
-- The admin panel and push notifications need the server (`npm start` or Render).
+The site is served from the `gh-pages` branch.
+
+**Admin page without a password.** Anyone can open the page, but only someone who can edit this GitHub repository can publish:
+1. Make a change (alert, species, contacts) and press **Publish**.
+2. The new file is copied and GitHub's editor opens.
+3. Select all, paste, and **Commit changes**.
+
+Phones get the change within about 1–10 minutes.
+
+| Admin edits | File on `gh-pages` |
+|---|---|
+| Weather alerts | `alerts.json` |
+| Species | `data/species.json` (new photos: upload to `img/` on GitHub, then add `img/name.jpg`) |
+| Contacts | `data/contacts.json` |
+| Identification key | `data/key.json` (edit on GitHub directly) |
+
+**Republishing after code changes:** run `sh scripts/publish-pages.sh`. It keeps what the admin page changed on GitHub (alerts, species, contacts, key, photos).
+To overwrite those with `alerts.json` and `seed/` from this folder, run `RESET_DATA=1 sh scripts/publish-pages.sh`.
+
+**What GitHub Pages cannot do** (it has no server):
+- Fisher observations are not collected. Fishers send them from the app with **Share all records** (WhatsApp/SMS/email).
+- No push notifications. Fishers see alerts when they open the app.
+- For those, run the server version (`npm start` locally, or Render) with its own password-protected admin at `/admin/`.

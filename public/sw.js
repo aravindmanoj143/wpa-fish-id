@@ -1,13 +1,13 @@
 /* Service worker: keeps the app working offline at sea, shows weather-alert notifications.
    All paths are relative to the worker's scope, so it works at "/" (server) and "/wpa-fish-id/" (GitHub Pages). */
-const SHELL = "wpa-shell-v2";
+const SHELL = "wpa-shell-v3";
 const MEDIA = "wpa-media-v1";
 const API = "wpa-api-v1";
 const BASE = new URL("./", self.location).pathname;           // "/" or "/wpa-fish-id/"
 const u = p => BASE + p;
 const SHELL_FILES = ["", "index.html", "style.css", "app.css", "config.js", "strings.js", "app.js",
   "manifest.webmanifest", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png"].map(u);
-const DATA_FILES = ["api/bootstrap", "api/alerts", "data/bootstrap.json", "alerts.json"].map(u);
+const DATA_FILES = ["api/bootstrap", "api/alerts", "alerts.json", "data/species.json", "data/key.json", "data/contacts.json"].map(u);
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(SHELL).then(c => c.addAll(SHELL_FILES)).then(() => self.skipWaiting()));
@@ -46,7 +46,7 @@ self.addEventListener("fetch", e => {
   const url = new URL(req.url);
   if (url.origin !== location.origin || !url.pathname.startsWith(BASE)) return;
   const p = url.pathname;
-  if (p.startsWith(u("admin")) || p.startsWith(u("api/admin"))) return;
+  if (p.startsWith(u("admin")) || p.startsWith(u("api/admin"))) return;   // admin always live, never cached
 
   if (DATA_FILES.includes(p)) {
     e.respondWith(networkFirst(req, API, 8000));

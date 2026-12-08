@@ -1,14 +1,16 @@
 #!/bin/sh
 # Builds the static app and publishes it to the gh-pages branch (served by GitHub Pages).
-# Keeps the live alerts.json that was edited on GitHub, so republishing never wipes an active alert.
-# Usage: sh scripts/publish-pages.sh
+# What the admin page changed on GitHub is kept: alerts.json, data/*.json and photos in img/.
+# To overwrite those with the files from this folder instead: RESET_DATA=1 sh scripts/publish-pages.sh
 set -e
 cd "$(dirname "$0")/.."
-git fetch -q origin gh-pages 2>/dev/null && git show origin/gh-pages:alerts.json > .live-alerts.json 2>/dev/null || rm -f .live-alerts.json
-[ -s .live-alerts.json ] && cp alerts.json .main-alerts.json && cp .live-alerts.json alerts.json
 node scripts/build-static.js
-[ -f .main-alerts.json ] && mv .main-alerts.json alerts.json
-rm -f .live-alerts.json
+if [ -z "$RESET_DATA" ] && git fetch -q origin gh-pages 2>/dev/null; then
+  for p in alerts.json data/species.json data/key.json data/contacts.json img; do
+    git archive origin/gh-pages "$p" 2>/dev/null | tar -x -C _site 2>/dev/null || true
+  done
+  echo "Kept live alerts, species, contacts and photos from GitHub"
+fi
 REMOTE=$(git remote get-url origin)
 cd _site
 git init -q -b gh-pages

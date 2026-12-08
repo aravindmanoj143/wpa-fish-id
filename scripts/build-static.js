@@ -20,13 +20,15 @@ alerts.forEach((a, i) => {
   }
 });
 
-const version = new Date().toISOString();
 fs.mkdirSync(path.join(OUT, "data"), { recursive: true });
-fs.writeFileSync(path.join(OUT, "data", "bootstrap.json"), JSON.stringify({
-  version, species: read("seed/species.json"), key: read("seed/key.json"),
-  contacts: read("seed/contacts.json"), alerts, serverTime: version,
-}));
-fs.writeFileSync(path.join(OUT, "alerts.json"), JSON.stringify(alerts));
+// one file per part, so the GitHub admin page can update each on its own
+const pretty = v => JSON.stringify(v, null, 1) + "\n";
+fs.writeFileSync(path.join(OUT, "data", "species.json"), pretty(read("seed/species.json")));
+fs.writeFileSync(path.join(OUT, "data", "key.json"), pretty(read("seed/key.json")));
+fs.writeFileSync(path.join(OUT, "data", "contacts.json"), pretty(read("seed/contacts.json")));
+// admin page for GitHub Pages (no server): edits are saved through the user's own GitHub login
+fs.cpSync(path.join(ROOT, "admin-pages"), path.join(OUT, "admin"), { recursive: true });
+fs.writeFileSync(path.join(OUT, "alerts.json"), JSON.stringify(alerts, null, 1) + "\n");
 fs.writeFileSync(path.join(OUT, "config.js"), 'window.WPA_CONFIG = { mode: "static" };\n');
 fs.writeFileSync(path.join(OUT, ".nojekyll"), "");
 console.log(`Built _site (${alerts.length} alert(s))`);

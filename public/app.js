@@ -75,7 +75,13 @@ const WX_SAFETY = {
 // alerts from alerts.json, observations stay on the phone and are sent with Share.
 const CFG = window.WPA_CONFIG || {};
 const STATIC = CFG.mode === "static";
-const URLS = STATIC ? {data: "data/bootstrap.json", alerts: "alerts.json"} : {data: "api/bootstrap", alerts: "api/alerts"};
+const URLS = STATIC ? {alerts: "alerts.json"} : {data: "api/bootstrap", alerts: "api/alerts"};
+// static mode: each part is its own file so the admin page can update one at a time on GitHub
+async function fetchStaticData(){
+  const get = u => fetchT(u, {cache: "no-cache"}, 12000).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  const [species, key, contacts] = await Promise.all(["data/species.json", "data/key.json", "data/contacts.json"].map(get));
+  return {species, key, contacts, alerts: ALERTS};
+}
 let LANG = "en";
 let SP = [], KEY = {}, CONTACTS = [], ALERTS = [];
 let dataLoaded = false, lastCheck = null, online = navigator.onLine;
@@ -108,9 +114,13 @@ function applyData(d){
 }
 async function loadData(){
   try {
-    const r = await fetchT(URLS.data, {cache: "no-cache"}, 12000);
-    if (!r.ok) throw new Error(r.status);
-    const d = await r.json();
+    let d;
+    if (STATIC) d = await fetchStaticData();
+    else {
+      const r = await fetchT(URLS.data, {cache: "no-cache"}, 12000);
+      if (!r.ok) throw new Error(r.status);
+      d = await r.json();
+    }
     applyData(d);
     lastCheck = new Date().toISOString();
     store.set("wpa_data", {...d, _checked: lastCheck});
