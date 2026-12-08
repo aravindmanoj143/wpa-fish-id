@@ -54,6 +54,8 @@ Object.assign(T, {
   rep_foot2:{en:"Contact numbers are maintained by the app administrator.",mr:"संपर्क क्रमांक ॲप प्रशासकाकडून अद्ययावत ठेवले जातात."},
   nav_wx:{en:"Weather",mr:"हवामान"},
   nav_rep:{en:"Report",mr:"नोंद"},
+  static_saved:{en:"Saved on this phone. Tap “Share all records” to send them to CMFRI by WhatsApp, SMS or email.",mr:"फोनमध्ये साठवले. सीएमएफआरआयला व्हॉट्सॲप, एसएमएस किंवा ईमेलने पाठवण्यासाठी “सर्व नोंदी पाठवा” दाबा."},
+  static_sub:{en:"Fill what you know. Records are kept on this phone — use “Share all records” to send them.",mr:"माहीत असेल ते भरा. नोंदी फोनमध्ये राहतात — पाठवण्यासाठी “सर्व नोंदी पाठवा” वापरा."},
   first_offline:{en:"Connect to the internet once to download the species data.",mr:"प्रजातींची माहिती डाउनलोड करण्यासाठी एकदा इंटरनेटशी जोडा."}
 });
 
@@ -69,6 +71,11 @@ const WX_SAFETY = {
 };
 
 /* ---------------- state ---------------- */
+// mode "server": talks to server.js. mode "static": GitHub Pages — data from JSON files,
+// alerts from alerts.json, observations stay on the phone and are sent with Share.
+const CFG = window.WPA_CONFIG || {};
+const STATIC = CFG.mode === "static";
+const URLS = STATIC ? {data: "data/bootstrap.json", alerts: "alerts.json"} : {data: "api/bootstrap", alerts: "api/alerts"};
 let LANG = "en";
 let SP = [], KEY = {}, CONTACTS = [], ALERTS = [];
 let dataLoaded = false, lastCheck = null, online = navigator.onLine;
@@ -92,7 +99,8 @@ function fetchT(url, opt = {}, ms = 10000){
 
 /* ---------------- data from server, cached on the phone ---------------- */
 function applyData(d){
-  SP = Array.isArray(d.species) ? d.species : [];
+  // image paths are stored as "/img/x.jpg"; make them relative so the app also works under a sub-folder
+  SP = (Array.isArray(d.species) ? d.species : []).map(s => ({...s, img: (s.img || []).map(u => String(u).replace(/^\//, ""))}));
   KEY = d.key || {};
   CONTACTS = d.contacts || [];
   ALERTS = d.alerts || [];
@@ -100,7 +108,7 @@ function applyData(d){
 }
 async function loadData(){
   try {
-    const r = await fetchT("/api/bootstrap", {}, 12000);
+    const r = await fetchT(URLS.data, {cache: "no-cache"}, 12000);
     if (!r.ok) throw new Error(r.status);
     const d = await r.json();
     applyData(d);
@@ -113,10 +121,10 @@ async function loadData(){
 }
 async function loadAlerts(){
   try {
-    const r = await fetchT("/api/alerts", {}, 10000);
+    const r = await fetchT(URLS.alerts, {cache: "no-cache"}, 10000);
     if (!r.ok) throw new Error(r.status);
     const d = await r.json();
-    ALERTS = d.alerts || [];
+    ALERTS = (Array.isArray(d) ? d : d.alerts) || [];
     lastCheck = new Date().toISOString();
     const cached = store.get("wpa_data", null);
     if (cached) { cached.alerts = ALERTS; cached._checked = lastCheck; store.set("wpa_data", cached); }
@@ -133,7 +141,11 @@ function precacheMedia(){
   caches.open("wpa-media-v1").then(c => urls.forEach(u => c.match(u).then(m => m || c.add(u).catch(() => {}))));
 }
 function setOnline(v){ online = v; $("netDot").classList.toggle("on", v); $("netDot").title = v ? "Online" : "Offline"; }
-function activeAlerts(){ const n = Date.now(); return ALERTS.filter(a => new Date(a.expires_at).getTime() > n); }
+function activeAlerts(){
+  const n = Date.now();
+  return ALERTS.filter(a => a && a.title_en && new Date(a.expires_at).getTime() > n && !a.cancelled_at)
+    .map(a => ({...a, level: ["info","warning","danger"].includes(a.level) ? a.level : "warning"}));
+}
 
 /* ---------------- language ---------------- */
 function toggleLang(){
@@ -324,7 +336,7 @@ function alertHtml(a, asButton){
     <div class="lv">⚠ ${esc(t("lv_" + a.level))}${a.area ? " · " + esc(a.area) : ""}</div>
     <div class="at">${esc(title)}</div>
     ${body && !asButton ? `<p class="ab">${esc(body)}</p>` : ""}
-    <div class="am">${esc(t("valid_until"))}: ${esc(fmtTime(a.expires_at))}${!asButton ? ` · ${esc(t("issued"))}: ${esc(fmtTime(a.created_at))}` : ""}</div>
+    <div class="am">${esc(t("valid_until"))}: ${esc(fmtTime(a.expires_at))}${!asButton && a.created_at ? ` · ${esc(t("issued"))}: ${esc(fmtTime(a.created_at))}` : ""}</div>
   </${tag}>`;
 }
 function renderAlertBits(){
@@ -353,6 +365,7 @@ async function currentSub(){
 }
 async function renderPush(msg){
   const btn = $("pushBtn"), m = $("pushMsg");
+  if (STATIC) { $("pushCard").classList.add("hide"); return; }
   if (!pushSupported()) {
     btn.classList.add("hide");
     m.textContent = isIOS() && !isStandalone() ? t("push_ios") : t("push_unsupported");
@@ -371,21 +384,21 @@ async function togglePush(){
     const reg = await navigator.serviceWorker.ready;
     const sub = await reg.pushManager.getSubscription();
     if (sub) {
-      await fetchT("/api/push/unsubscribe", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({endpoint: sub.endpoint})}).catch(() => {});
+      await fetchT("api/push/unsubscribe", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({endpoint: sub.endpoint})}).catch(() => {});
       await sub.unsubscribe();
       return renderPush();
     }
     if (await Notification.requestPermission() !== "granted") return renderPush();
-    const {key} = await (await fetchT("/api/push/key")).json();
+    const {key} = await (await fetchT("api/push/key")).json();
     const ns = await reg.pushManager.subscribe({userVisibleOnly: true, applicationServerKey: b64ToBytes(key)});
-    const r = await fetchT("/api/push/subscribe", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({sub: ns, lang: LANG})});
+    const r = await fetchT("api/push/subscribe", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({sub: ns, lang: LANG})});
     if (!r.ok) throw new Error(r.status);
     renderPush();
   } catch(e) { renderPush(t("push_fail")); }
 }
 async function updatePushLang(){
   const sub = await currentSub().catch(() => null);
-  if (sub) fetchT("/api/push/subscribe", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({sub, lang: LANG})}).catch(() => {});
+  if (sub) fetchT("api/push/subscribe", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({sub, lang: LANG})}).catch(() => {});
 }
 
 /* ---------------- report: contacts ---------------- */
@@ -456,7 +469,7 @@ function saveRec(){
              photo: photoData, created: new Date().toISOString(), sent: false};
   store.set("wpa_me", {name: r.reporter, phone: r.phone});
   const all = recs(); all.unshift(r);
-  let msg = t("queued");
+  let msg = t(STATIC ? "static_saved" : "queued");
   if (!saveRecs(all)) { r.photo = null; r.photoLost = true; saveRecs(all); msg = t("full"); }
   ["f_gear","f_size","f_loc","f_note","f_date"].forEach(i => $(i).value = "");
   $("f_photo").value = ""; photoData = null; $("f_photo_prev").classList.add("hide");
@@ -467,14 +480,14 @@ function saveRec(){
 }
 let syncing = false;
 async function syncNow(manual){
-  if (syncing) return;
+  if (syncing || STATIC) { if (STATIC) renderRecs(); return; }
   const all = recs(), pending = all.filter(r => !r.sent);
   if (!pending.length) { renderRecs(); return; }
   syncing = true;
   let sent = 0;
   for (const r of pending) {
     try {
-      const res = await fetchT("/api/observations", {method: "POST", headers: {"Content-Type": "application/json"},
+      const res = await fetchT("api/observations", {method: "POST", headers: {"Content-Type": "application/json"},
         body: JSON.stringify({...r, lang: LANG})}, 30000);
       if (!res.ok && res.status !== 400) throw new Error(res.status);
       r.sent = true; r.sentAt = new Date().toISOString();
@@ -494,7 +507,7 @@ function recText(){
   return "WPA Schedule I — field records (ICAR-CMFRI Mumbai RS)\n" +
     recs().map(r => {
       const s = byId(r.sp);
-      return [r.date, (s ? s.sci : r.sp), r.size && r.size + " cm", r.gear, t(r.fate), r.loc, r.note].filter(Boolean).join(" | ");
+      return [r.date, (s ? s.sci : r.sp), r.size && r.size + " cm", r.gear, t(r.fate), r.loc, r.note, r.reporter, r.phone].filter(Boolean).join(" | ");
     }).join("\n");
 }
 function shareRecs(){
@@ -507,7 +520,7 @@ function shareRecs(){
 function renderRecs(){
   const all = recs();
   const waiting = all.filter(r => !r.sent).length;
-  $("repBadge").classList.toggle("hide", !waiting);
+  $("repBadge").classList.toggle("hide", STATIC || !waiting);
   $("repBadge").classList.add("warn");
   const box = $("recList");
   box.innerHTML = all.length
@@ -515,7 +528,7 @@ function renderRecs(){
       all.map((r, i) => {
         const s = byId(r.sp);
         const name = s ? (s[LANG] || s.en) : (r.sp === "unknown" ? t("sp_unknown") : r.sp);
-        return `<tr><td>${esc(name)}<br><span class="st ${r.sent ? "sent" : "wait"}">${esc(t(r.sent ? "st_sent" : "st_wait"))}</span>
+        return `<tr><td>${esc(name)}<br>${STATIC ? "" : `<span class="st ${r.sent ? "sent" : "wait"}">${esc(t(r.sent ? "st_sent" : "st_wait"))}</span>`}
           <span class="muted">${esc(t(r.fate))}${r.photo || r.hadPhoto ? " · 📷" : ""}</span></td>
           <td>${esc((r.date || "").replace("T", " "))}</td>
           <td><button class="iconbtn" style="background:#EEF3F4;border-color:var(--line);color:var(--danger);min-height:36px;min-width:36px" onclick="if(confirm('${esc(t("del"))}?'))delRec(${i})">✕</button></td></tr>`;
@@ -532,16 +545,23 @@ $("installBtn").onclick = async () => { if (!installEvt) return; installEvt.prom
 LANG = store.get("wpa_lang", "en") === "mr" ? "mr" : "en";
 const cached = store.get("wpa_data", null);
 if (cached) { applyData(cached); lastCheck = cached._checked || null; }
+if (STATIC) {
+  document.querySelector('[data-t="rep_form_sub2"]').dataset.t = "static_sub";
+  document.querySelector('[data-t="f_send"]').dataset.t = "f_save";
+  document.querySelector('[onclick="syncNow(true)"]').classList.add("hide");
+  $("f_photo").closest(".field").classList.add("hide");   // photos can't be shared as text
+}
 applyLang();
 show("home", false);
 history.replaceState({d: 0}, "");
 if (location.hash === "#weather") show("wx");
 
 if ("serviceWorker" in navigator) {
-  navigator.serviceWorker.register("/sw.js").catch(() => {});
+  navigator.serviceWorker.register("sw.js").catch(() => {});
   navigator.serviceWorker.addEventListener("message", e => { if (e.data && e.data.type === "alert") loadAlerts(); });
 }
-loadData().then(() => syncNow());
+// static mode: alerts.json is edited on its own on GitHub, so always read it after the species data
+loadData().then(() => STATIC ? loadAlerts() : syncNow());
 window.addEventListener("online", () => { setOnline(true); loadAlerts(); syncNow(); });
 window.addEventListener("offline", () => setOnline(false));
 document.addEventListener("visibilitychange", () => { if (!document.hidden) { loadAlerts(); syncNow(); } });

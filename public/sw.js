@@ -1,9 +1,13 @@
-/* Service worker: keeps the app working offline at sea, shows weather-alert notifications. */
-const SHELL = "wpa-shell-v1";
+/* Service worker: keeps the app working offline at sea, shows weather-alert notifications.
+   All paths are relative to the worker's scope, so it works at "/" (server) and "/wpa-fish-id/" (GitHub Pages). */
+const SHELL = "wpa-shell-v2";
 const MEDIA = "wpa-media-v1";
 const API = "wpa-api-v1";
-const SHELL_FILES = ["/", "/index.html", "/style.css", "/app.css", "/strings.js", "/app.js",
-  "/manifest.webmanifest", "/icons/icon.svg", "/icons/icon-192.png", "/icons/icon-512.png"];
+const BASE = new URL("./", self.location).pathname;           // "/" or "/wpa-fish-id/"
+const u = p => BASE + p;
+const SHELL_FILES = ["", "index.html", "style.css", "app.css", "config.js", "strings.js", "app.js",
+  "manifest.webmanifest", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png"].map(u);
+const DATA_FILES = ["api/bootstrap", "api/alerts", "data/bootstrap.json", "alerts.json"].map(u);
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(SHELL).then(c => c.addAll(SHELL_FILES)).then(() => self.skipWaiting()));
@@ -40,16 +44,17 @@ self.addEventListener("fetch", e => {
   const req = e.request;
   if (req.method !== "GET") return;
   const url = new URL(req.url);
-  if (url.origin !== location.origin) return;
-  if (url.pathname.startsWith("/admin") || url.pathname.startsWith("/api/admin")) return;
+  if (url.origin !== location.origin || !url.pathname.startsWith(BASE)) return;
+  const p = url.pathname;
+  if (p.startsWith(u("admin")) || p.startsWith(u("api/admin"))) return;
 
-  if (url.pathname === "/api/bootstrap" || url.pathname === "/api/alerts") {
+  if (DATA_FILES.includes(p)) {
     e.respondWith(networkFirst(req, API, 8000));
-  } else if (url.pathname.startsWith("/img/") || url.pathname.startsWith("/media/")) {
+  } else if (p.startsWith(u("img/")) || p.startsWith(u("media/"))) {
     e.respondWith(cacheFirst(req, MEDIA));
   } else if (req.mode === "navigate") {
-    e.respondWith(networkFirst(new Request("/index.html"), SHELL, 4000).catch(() => caches.match("/index.html")));
-  } else if (SHELL_FILES.includes(url.pathname)) {
+    e.respondWith(networkFirst(new Request(u("index.html")), SHELL, 4000).catch(() => caches.match(u("index.html"))));
+  } else if (SHELL_FILES.includes(p)) {
     e.respondWith(networkFirst(req, SHELL, 4000));
   }
 });
@@ -60,12 +65,11 @@ self.addEventListener("push", e => {
   e.waitUntil((async () => {
     await self.registration.showNotification(d.title || "Weather alert", {
       body: d.body || "",
-      icon: "/icons/icon-192.png",
-      badge: "/icons/icon-192.png",
+      icon: u("icons/icon-192.png"),
+      badge: u("icons/icon-192.png"),
       tag: "wpa-alert-" + (d.id || Date.now()),
       requireInteraction: d.level === "danger",
       vibrate: d.level === "danger" ? [400, 150, 400, 150, 400] : [200, 100, 200],
-      data: { url: d.url || "/#weather" },
     });
     const cs = await self.clients.matchAll({ type: "window" });
     cs.forEach(c => c.postMessage({ type: "alert" }));
@@ -74,7 +78,7 @@ self.addEventListener("push", e => {
 
 self.addEventListener("notificationclick", e => {
   e.notification.close();
-  const url = (e.notification.data && e.notification.data.url) || "/#weather";
+  const url = u("#weather");
   e.waitUntil((async () => {
     const cs = await self.clients.matchAll({ type: "window", includeUncontrolled: true });
     for (const c of cs) { if ("focus" in c) { await c.navigate(url).catch(() => {}); return c.focus(); } }
