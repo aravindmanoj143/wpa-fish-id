@@ -1,0 +1,22 @@
+# Render Blueprint — https://render.com/docs/blueprint-spec
+# Free plan: the disk is temporary. Observations, alerts and admin edits are
+# lost on every restart/redeploy, and the app sleeps after 15 min idle.
+# For real use switch to plan: starter and add a disk mounted at /var/data with DATA_DIR=/var/data.
+services:
+  - type: web
+    name: wpa-fish-id
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/alerts
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: TRUST_PROXY
+        value: "true"
+      - key: ADMIN_PASSWORD
+        generateValue: true      # see it in Render → Environment
+      - key: VAPID_SUBJECT
+        sync: false              # e.g. mailto:office@example.org

@@ -57,13 +57,17 @@ function secretFile(name, make) {
 }
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD ||
   secretFile("admin-password.txt", () => crypto.randomBytes(9).toString("base64url"));
-const vapid = JSON.parse(secretFile("vapid.json", () => JSON.stringify(webpush.generateVAPIDKeys())));
+// On hosts with a temporary disk (e.g. Render free), set VAPID_PUBLIC_KEY / VAPID_PRIVATE_KEY so push keys survive restarts.
+const vapid = process.env.VAPID_PUBLIC_KEY && process.env.VAPID_PRIVATE_KEY
+  ? { publicKey: process.env.VAPID_PUBLIC_KEY, privateKey: process.env.VAPID_PRIVATE_KEY }
+  : JSON.parse(secretFile("vapid.json", () => JSON.stringify(webpush.generateVAPIDKeys())));
 webpush.setVapidDetails(process.env.VAPID_SUBJECT || "mailto:admin@example.org", vapid.publicKey, vapid.privateKey);
 
 /* ------------------------------------------------------------- helpers */
 const app = express();
 app.disable("x-powered-by");
-app.set("trust proxy", "loopback");
+// Behind a hosting proxy (Render, nginx…) set TRUST_PROXY=true so rate limits see each phone's IP, not the proxy's.
+app.set("trust proxy", process.env.TRUST_PROXY === "true" ? true : "loopback");
 app.use((req, res, next) => {
   res.set("X-Content-Type-Options", "nosniff");
   res.set("Referrer-Policy", "same-origin");
@@ -125,7 +129,7 @@ app.get("/api/alerts", (req, res) => {
   res.json({ alerts: activeAlerts(), version: getSetting("data_version"), serverTime: now() });
 });
 
-app.post("/api/observations", limit("obs", 40, 3600e3), express.json({ limit: "5mb" }), (req, res) => {
+app.post("/api/observations", limit("obs", 120, 3600e3), express.json({ limit: "5mb" }), (req, res) => {
   const b = req.body || {};
   const clientId = str(b.client_id, 64);
   if (!clientId) return bad(res, "client_id required");
