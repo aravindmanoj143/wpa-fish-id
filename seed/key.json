@@ -1,0 +1,456 @@
+{
+ "start": {
+  "q": {
+   "en": "What does the animal look like?",
+   "mr": "मासा कसा दिसतो?"
+  },
+  "hint": {
+   "en": "Look at the whole body shape first, and where the gill openings are.",
+   "mr": "पहिल्यांदा शरीराचा एकूण आकार व कल्ल्यांच्या फटी कुठे आहेत ते पहा."
+  },
+  "opts": [
+   {
+    "art": "shark",
+    "to": "shark",
+    "l": {
+     "en": "Torpedo-shaped, like a shark",
+     "mr": "शार्कसारखे लांबट शरीर"
+    },
+    "s": {
+     "en": "5 gill slits on the side of the head",
+     "mr": "डोक्याच्या बाजूला ५ कल्ल्यांच्या फटी"
+    }
+   },
+   {
+    "art": "ray",
+    "to": "ray",
+    "l": {
+     "en": "Flat and wing-like, like a ray",
+     "mr": "चपटे व पंखांसारखे, पाकटासारखे"
+    },
+    "s": {
+     "en": "Gill openings underneath the body",
+     "mr": "कल्ल्यांच्या फटी शरीराखाली"
+    }
+   },
+   {
+    "art": "saw",
+    "to": "saw",
+    "l": {
+     "en": "Has a long saw with teeth on the snout",
+     "mr": "तोंडापुढे दातांची लांब करवत"
+    },
+    "s": {
+     "en": "Teeth along both edges of the saw",
+     "mr": "करवतीच्या दोन्ही कडांना दात"
+    }
+   },
+   {
+    "art": "guitar",
+    "to": "guitar",
+    "l": {
+     "en": "Flat in front, thick shark-like tail",
+     "mr": "पुढे चपटे, शेपटी शार्कसारखी जाड"
+    },
+    "s": {
+     "en": "Guitar or wedge shaped, no saw",
+     "mr": "गिटार किंवा पाचरीसारखा आकार, करवत नाही"
+    }
+   },
+   {
+    "art": "grouper",
+    "to": "bony",
+    "l": {
+     "en": "Ordinary fish with scales and a big mouth",
+     "mr": "खवले असलेला मोठ्या तोंडाचा साधा मासा"
+    },
+    "s": {
+     "en": "Bony fish, spiny fins",
+     "mr": "हाडांचा मासा, काटेरी पंख"
+    }
+   }
+  ]
+ },
+ "shark": {
+  "q": {
+   "en": "Now look at the head.",
+   "mr": "आता डोके पहा."
+  },
+  "hint": {
+   "en": "Head shape separates the protected sharks from the common ones.",
+   "mr": "डोक्याच्या आकारावरून संरक्षित शार्क सामान्य शार्कपासून वेगळे ओळखता येतात."
+  },
+  "opts": [
+   {
+    "art": "hammer",
+    "to": "hammer",
+    "l": {
+     "en": "Head flattened sideways like a hammer or wings",
+     "mr": "डोके बाजूला पसरट, हातोड्यासारखे किंवा पंखांसारखे"
+    }
+   },
+   {
+    "sp": "rhincodon",
+    "l": {
+     "en": "Huge fish, wide mouth at the front, white spots in rows",
+     "mr": "प्रचंड मोठा, पुढे रुंद तोंड, पांढऱ्या ठिपक्यांच्या रांगा"
+    }
+   },
+   {
+    "sp": "longimanus",
+    "l": {
+     "en": "Very long wide rounded pectoral fins with white rounded tips",
+     "mr": "खूप लांब रुंद गोलसर छातीचे पंख, टोके पांढरी व गोलसर"
+    }
+   },
+   {
+    "sp": "gangeticus",
+    "l": {
+     "en": "Stout body, very small eyes, blunt snout, from muddy estuary water",
+     "mr": "जाड शरीर, खूप लहान डोळे, बोथट नाक, गढूळ खाडीच्या पाण्यातून"
+    }
+   },
+   {
+    "sp": "hemiodon",
+    "l": {
+     "en": "Slender grey shark about 1 m, black fin tips, white flank band, ridge between dorsals",
+     "mr": "सुमारे १ मीटर सडपातळ करडा शार्क, पंखांची टोके काळी, कुशीवर पांढरा पट्टा, पाठीच्या पंखांमध्ये कड"
+    }
+   },
+   {
+    "unsure": "shark"
+   }
+  ]
+ },
+ "hammer": {
+  "q": {
+   "en": "Look at the front edge of the hammer.",
+   "mr": "हातोड्याची पुढची कड पहा."
+  },
+  "hint": {
+   "en": "Sight along the front of the head from directly above.",
+   "mr": "डोक्याच्या पुढच्या कडेकडे थेट वरून पहा."
+  },
+  "opts": [
+   {
+    "sp": "blochii",
+    "l": {
+     "en": "Head extremely wide, narrow and wing-like; eyes at the far ends",
+     "mr": "डोके अत्यंत रुंद, अरुंद व पंखांसारखे; डोळे अगदी टोकाला"
+    }
+   },
+   {
+    "sp": "mokarran",
+    "l": {
+     "en": "Front edge almost straight, with a notch in the middle; dorsal fin very tall and sickle-shaped",
+     "mr": "पुढची कड जवळजवळ सरळ, मधोमध खाच; पाठीचा पंख खूप उंच व विळ्यासारखा"
+    }
+   },
+   {
+    "sp": "zygaena",
+    "l": {
+     "en": "Front edge broadly arched and smooth, no notch in the middle",
+     "mr": "पुढची कड रुंद कमानदार व गुळगुळीत, मधोमध खाच नाही"
+    }
+   },
+   {
+    "unsure": "hammer"
+   }
+  ]
+ },
+ "ray": {
+  "q": {
+   "en": "Look at the front of the head and at the tail.",
+   "mr": "डोक्याचा पुढचा भाग व शेपटी पहा."
+  },
+  "opts": [
+   {
+    "art": "manta",
+    "to": "manta",
+    "l": {
+     "en": "Two fleshy horns or flaps at the front of the head",
+     "mr": "डोक्याच्या पुढे मांसल दोन शिंगे किंवा लोब"
+    }
+   },
+   {
+    "art": "eagle",
+    "to": "eagle",
+    "l": {
+     "en": "One pointed snout lobe sticking forward; long tail with no sting",
+     "mr": "नाकाचा एकच टोकदार लोब पुढे आलेला; लांब शेपटी, काटा नाही"
+    }
+   },
+   {
+    "art": "ray",
+    "to": "whip",
+    "l": {
+     "en": "Diamond or oval disc; whip tail with a sting",
+     "mr": "हिरा किंवा अंडाकृती डिस्क; चाबकासारखी शेपटी, काटा आहे"
+    }
+   },
+   {
+    "sp": "asperrimus",
+    "l": {
+     "en": "Almost round disc, rough thorny back, short tail with no sting",
+     "mr": "जवळजवळ गोल डिस्क, पाठ खरखरीत काटेरी, आखूड शेपटी, काटा नाही"
+    }
+   },
+   {
+    "unsure": "ray"
+   }
+  ]
+ },
+ "manta": {
+  "q": {
+   "en": "Where is the mouth, and what is the marking on the back?",
+   "mr": "तोंड कुठे आहे व पाठीवर कोणती खूण आहे?"
+  },
+  "hint": {
+   "en": "Mouth at the very front means a manta; mouth underneath means a devil ray.",
+   "mr": "तोंड अगदी पुढे असेल तर मांटा; खाली असेल तर डेव्हिल रे."
+  },
+  "opts": [
+   {
+    "sp": "birostris",
+    "l": {
+     "en": "Mouth at the front; white shoulder patches forming a “T”; very large",
+     "mr": "तोंड पुढे; खांद्यावर पांढरे ठिपके “T” आकारात; खूप मोठा"
+    }
+   },
+   {
+    "sp": "alfredi",
+    "l": {
+     "en": "Mouth at the front; white marking on the back like a “Y”",
+     "mr": "तोंड पुढे; पाठीवरची पांढरी खूण “Y” आकारात"
+    }
+   },
+   {
+    "sp": "tarapacana",
+    "l": {
+     "en": "Mouth underneath the head; strongly sickle-shaped wings; olive-brown",
+     "mr": "तोंड डोक्याखाली; पंख जोरदार विळ्यासारखे; जैतुनी तपकिरी"
+    }
+   },
+   {
+    "unsure": "manta"
+   }
+  ]
+ },
+ "eagle": {
+  "q": {
+   "en": "What is the pattern on the back?",
+   "mr": "पाठीवरची नक्षी कशी आहे?"
+  },
+  "opts": [
+   {
+    "sp": "maculatus",
+    "l": {
+     "en": "Many white spots on the rear of the disc; tail about 6 times the disc length",
+     "mr": "डिस्कच्या मागच्या भागावर अनेक पांढरे ठिपके; शेपटी डिस्कच्या ६ पट"
+    }
+   },
+   {
+    "sp": "milvus",
+    "l": {
+     "en": "Yellowish cross-bands over the back",
+     "mr": "पाठीवर पिवळसर आडवे पट्टे"
+    }
+   },
+   {
+    "sp": "vespertilio",
+    "l": {
+     "en": "Dark network of lines and rings; very large, up to 3 m wide",
+     "mr": "गडद रेषा व वर्तुळांची जाळीदार नक्षी; खूप मोठा, ३ मी रुंद"
+    }
+   },
+   {
+    "unsure": "eagle"
+   }
+  ]
+ },
+ "whip": {
+  "q": {
+   "en": "How big is it, and what shape is the snout?",
+   "mr": "आकार किती व नाकाचा आकार कसा?"
+  },
+  "hint": {
+   "en": "Keep clear of the tail while you look.",
+   "mr": "पाहताना शेपटीपासून दूर राहा."
+  },
+  "opts": [
+   {
+    "sp": "fluviatilis",
+    "l": {
+     "en": "Diamond disc up to about 1 m wide, pointed snout; estuary or river mouth",
+     "mr": "हिऱ्याच्या आकाराचा डिस्क सुमारे १ मी रुंद, नाक टोकदार; खाडी किंवा नदीमुख"
+    }
+   },
+   {
+    "sp": "polylepis",
+    "l": {
+     "en": "Very large, up to 2 m wide, broad snout, thick tail base",
+     "mr": "खूप मोठा, २ मी रुंद, नाक रुंद, शेपटीचा बुडखा जाड"
+    }
+   },
+   {
+    "unsure": "whip"
+   }
+  ]
+ },
+ "saw": {
+  "q": {
+   "en": "Look at the saw, then at the first back fin.",
+   "mr": "करवत पहा, नंतर पाठीचा पहिला पंख पहा."
+  },
+  "hint": {
+   "en": "Where the first dorsal fin starts, compared with the pelvic fins, separates the Pristis sawfishes.",
+   "mr": "पाठीचा पहिला पंख ओटीपोटाच्या पंखांच्या तुलनेत कुठे सुरू होतो यावरून Pristis करवत मासे वेगळे ओळखतात."
+  },
+  "opts": [
+   {
+    "sp": "cuspidata",
+    "l": {
+     "en": "Saw narrow, no teeth on the quarter near the head; tail fin crescent-shaped",
+     "mr": "करवत अरुंद, डोक्याजवळच्या एक-चतुर्थांशावर दात नाहीत; शेपटीचा पंख चंद्रकोरीसारखा"
+    }
+   },
+   {
+    "sp": "pristis",
+    "l": {
+     "en": "First back fin starts in front of the pelvic fins; tail fin has a lower lobe",
+     "mr": "पाठीचा पहिला पंख ओटीपोटाच्या पंखांच्या पुढे सुरू; शेपटीच्या पंखाला खालचे टोक"
+    }
+   },
+   {
+    "sp": "zijsron",
+    "l": {
+     "en": "First back fin starts above the middle of the pelvic-fin base; saw long with many small teeth",
+     "mr": "पाठीचा पहिला पंख ओटीपोटाच्या पंखाच्या तळाच्या मधावर सुरू; करवत लांब, अनेक बारीक दात"
+    }
+   },
+   {
+    "sp": "clavata",
+    "l": {
+     "en": "First back fin starts slightly behind the pelvic fins; saw short; small fish",
+     "mr": "पाठीचा पहिला पंख ओटीपोटाच्या पंखांच्या थोडा मागे सुरू; करवत आखूड; मासा लहान"
+    }
+   },
+   {
+    "sp": "pectinata",
+    "l": {
+     "en": "First back fin above or behind the pelvic fins (Atlantic species — verify)",
+     "mr": "पाठीचा पहिला पंख ओटीपोटाच्या पंखांवर किंवा मागे (अटलांटिक प्रजाती — तपासा)"
+    }
+   },
+   {
+    "unsure": "saw"
+   }
+  ]
+ },
+ "guitar": {
+  "q": {
+   "en": "Look at the snout.",
+   "mr": "नाक पहा."
+  },
+  "hint": {
+   "en": "All wedgefishes and guitarfishes on this list are protected — the group alone is enough to release it.",
+   "mr": "या यादीतील सर्व वेजफिश व गिटार मासे संरक्षित आहेत — गट ओळखला तरी सोडणे पुरेसे आहे."
+  },
+  "opts": [
+   {
+    "sp": "ancylostoma",
+    "l": {
+     "en": "Snout broad and semi-circular; mouth strongly wavy; heavy thorn ridges on back and over the eyes",
+     "mr": "नाक रुंद व अर्धवर्तुळाकार; तोंड जोरदार नागमोडी; पाठीवर व डोळ्यांवर जाड काटेरी कडा"
+    }
+   },
+   {
+    "art": "guitar",
+    "to": "wedge",
+    "l": {
+     "en": "Bottle-shaped snout, with a black spot on each pectoral fin",
+     "mr": "बाटलीसारखे नाक, प्रत्येक छातीच्या पंखावर काळा ठिपका"
+    }
+   },
+   {
+    "sp": "thouin",
+    "l": {
+     "en": "Long snout with a swollen club-like tip; plain yellow-brown, no spots; large",
+     "mr": "लांब नाक, टोक फुगीर; एकसारखा पिवळा-तपकिरी, ठिपके नाहीत; मोठा"
+    }
+   },
+   {
+    "sp": "obtusus",
+    "l": {
+     "en": "Short broadly triangular snout; plain grey; under 1 m",
+     "mr": "आखूड रुंद त्रिकोणी नाक; एकसारखा करडा; १ मीटरपेक्षा लहान"
+    }
+   },
+   {
+    "unsure": "guitar"
+   }
+  ]
+ },
+ "wedge": {
+  "q": {
+   "en": "Look closely at the spot pattern and the spiracle behind the eye.",
+   "mr": "ठिपक्यांची रचना व डोळ्यामागील श्वासरंध्र बारकाईने पहा."
+  },
+  "hint": {
+   "en": "All three are protected. If you cannot separate them, still release it and record it as Rhynchobatus sp.",
+   "mr": "तिन्ही संरक्षित आहेत. वेगळे ओळखता आले नाही तरी सोडा व नोंद Rhynchobatus sp. अशी करा."
+  },
+  "opts": [
+   {
+    "sp": "djiddensis",
+    "l": {
+     "en": "Black spot ringed by 4–5 white spots; small thorns around the eye",
+     "mr": "काळ्या ठिपक्याभोवती ४–५ पांढरे ठिपके; डोळ्याभोवती बारीक काटे"
+    }
+   },
+   {
+    "sp": "australiae",
+    "l": {
+     "en": "3 white spots in a line in front of the black spot, 2 below it",
+     "mr": "काळ्या ठिपक्याच्या पुढे ओळीत ३ पांढरे ठिपके, खाली २"
+    }
+   },
+   {
+    "sp": "laevis",
+    "l": {
+     "en": "Spiracle with two skin folds; spot pattern before the dorsal not reaching the midline",
+     "mr": "श्वासरंध्रावर कातडीच्या दोन घड्या; पाठीच्या पंखाआधीची ठिपक्यांची रचना मध्यरेषेपर्यंत नाही"
+    }
+   },
+   {
+    "unsure": "wedge"
+   }
+  ]
+ },
+ "bony": {
+  "q": {
+   "en": "Is it a very large grouper?",
+   "mr": "हा खूप मोठा ग्रुपर आहे का?"
+  },
+  "hint": {
+   "en": "Only one bony fish is on this Schedule I list.",
+   "mr": "या अनुसूची १ यादीत केवळ एकच हाडांचा मासा आहे."
+  },
+  "opts": [
+   {
+    "sp": "lanceolatus",
+    "l": {
+     "en": "Very large heavy grouper, huge mouth, mottled blotches, rounded fins",
+     "mr": "खूप मोठा भरदार ग्रुपर, मोठे तोंड, डागांची नक्षी, गोलसर पंख"
+    }
+   },
+   {
+    "none": 1,
+    "l": {
+     "en": "No — an ordinary food fish",
+     "mr": "नाही — सामान्य खाण्याचा मासा"
+    }
+   }
+  ]
+ }
+}

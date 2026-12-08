@@ -1,0 +1,1236 @@
+[
+ {
+  "id": "rhincodon",
+  "grp": "shark",
+  "art": "shark",
+  "haz": "shark",
+  "en": "Whale shark",
+  "mr": "व्हेल शार्क (बहिरा मासा)",
+  "sci": "Rhincodon typus",
+  "fam": "Rhincodontidae",
+  "size": {
+   "en": "TL 18 m",
+   "mr": "एकूण लांबी १८ मी"
+  },
+  "gear": {
+   "en": "Trawl net, dol net, gill net",
+   "mr": "ट्रॉल, डोल, गिलनेट"
+  },
+  "q": {
+   "en": [
+    "Enormous — bigger than the boat's beam.",
+    "Rows of white spots and pale stripes on a dark grey back.",
+    "Very wide, almost terminal mouth at the front of a flat head."
+   ],
+   "mr": [
+    "प्रचंड मोठा — नौकेच्या रुंदीपेक्षा मोठा.",
+    "गडद करड्या पाठीवर पांढऱ्या ठिपक्यांच्या व पट्ट्यांच्या रांगा.",
+    "चपट्या डोक्याच्या पुढच्या टोकाला खूप रुंद तोंड."
+   ]
+  },
+  "chars": [
+   "Head very wide and flattened; mouth very wide, almost terminal on the head; teeth minute.",
+   "Gill slits long, 4 over the pectoral-fin base; caudal fin with a strong lower lobe but no subterminal notch.",
+   "Caudal peduncle depressed with a strong keel on each side; upper precaudal pit present."
+  ],
+  "col": {
+   "en": "Dark grey, reddish or greenish grey above with white or yellow spots and transverse stripes; white or yellowish below.",
+   "mr": "वरून गडद करडा, तांबूस किंवा हिरवट करडा; पांढरे-पिवळे ठिपके व आडव्या पट्ट्या; खालून पांढरट."
+  },
+  "img": [
+   "/img/image11.png",
+   "/img/image12.jpeg",
+   "/img/image13.png"
+  ],
+  "sort": 0
+ },
+ {
+  "id": "hemiodon",
+  "grp": "shark",
+  "art": "shark",
+  "haz": "shark",
+  "en": "Pondicherry shark",
+  "mr": "पॉन्डिचेरी शार्क",
+  "sci": "Carcharhinus hemiodon",
+  "fam": "Carcharhinidae",
+  "size": {
+   "en": "TL 102 cm",
+   "mr": "एकूण लांबी १०२ सेंमी"
+  },
+  "gear": {
+   "en": "Trawl net, gill net, longline",
+   "mr": "ट्रॉल, गिलनेट, लांब गळ"
+  },
+  "q": {
+   "en": [
+    "Small slender grey shark, about a metre.",
+    "Black tips on the pectoral, second dorsal and both tail lobes.",
+    "A clear white band along the flank; a ridge of skin between the two dorsal fins."
+   ],
+   "mr": [
+    "लहान, सडपातळ करडा शार्क, सुमारे एक मीटर.",
+    "छातीचे पंख, दुसरा पाठीचा पंख व शेपटीच्या दोन्ही टोकांना काळी टोके.",
+    "कुशीवर स्पष्ट पांढरा पट्टा; दोन पाठीच्या पंखांमध्ये कातडीची कड."
+   ]
+  },
+  "chars": [
+   "Slender body; snout moderately long and pointed; eyes relatively large.",
+   "First dorsal fin moderately large, originating above or slightly behind the pectoral-fin base; second dorsal moderately large with a short rear tip.",
+   "Pectoral fins moderately long; upper caudal lobe well developed. Interdorsal ridge present."
+  ],
+  "col": {
+   "en": "Grey above, white below; tips of pectoral, second dorsal and both caudal lobes black; a conspicuous white band on the flank.",
+   "mr": "वरून करडा, खालून पांढरा; पंखांची टोके काळी; कुशीवर ठळक पांढरा पट्टा."
+  },
+  "note": {
+   "en": "Extremely rare — was considered possibly extinct until recent records. Any suspected specimen must be photographed and reported to CMFRI immediately; do not discard it.",
+   "mr": "अत्यंत दुर्मिळ — अलीकडच्या नोंदींपर्यंत नामशेष मानला जात होता. संशयित नमुन्याचे फोटो काढून तत्काळ सीएमएफआरआयला कळवा; टाकून देऊ नका."
+  },
+  "img": [
+   "/img/image14.jpeg",
+   "/img/image15.jpeg"
+  ],
+  "sort": 1
+ },
+ {
+  "id": "gangeticus",
+  "grp": "shark",
+  "art": "shark",
+  "haz": "shark",
+  "en": "Ganges shark",
+  "mr": "गंगा शार्क",
+  "sci": "Glyphis gangeticus",
+  "fam": "Carcharhinidae",
+  "size": {
+   "en": "TL 2 m",
+   "mr": "एकूण लांबी २ मी"
+  },
+  "gear": {
+   "en": "Gill net, trawl net, longline",
+   "mr": "गिलनेट, ट्रॉल, लांब गळ"
+  },
+  "q": {
+   "en": [
+    "Stout, heavy-bodied shark with a short, broadly rounded snout.",
+    "Eyes very small for the size of the head.",
+    "Caught in muddy water — river mouths, creeks and estuaries."
+   ],
+   "mr": [
+    "जाड, भरदार शरीर; बोथट व रुंद नाक.",
+    "डोक्याच्या आकाराच्या तुलनेत डोळे खूप लहान.",
+    "गढूळ पाण्यात सापडतो — नदीमुख, खाड्या व खाजण."
+   ]
+  },
+  "chars": [
+   "Body stout and robust; snout short and broadly rounded; eyes very small.",
+   "First dorsal fin triangular, originating above the pectoral-fin base; second dorsal nearly as large as the first.",
+   "Pectoral fins moderately broad; teeth triangular and serrated in the upper jaw; adapted to turbid riverine waters."
+  ],
+  "col": {
+   "en": "Grey to brownish grey above; pale or whitish below; fins without prominent markings.",
+   "mr": "वरून करडा ते तपकिरी करडा; खालून फिकट पांढरट; पंखांवर ठळक खुणा नाहीत."
+  },
+  "img": [
+   "/img/image16.jpeg"
+  ],
+  "sort": 2
+ },
+ {
+  "id": "longimanus",
+  "grp": "shark",
+  "art": "shark",
+  "haz": "shark",
+  "en": "Oceanic whitetip shark",
+  "mr": "ओशियानिक व्हाइटटिप शार्क",
+  "sci": "Carcharhinus longimanus",
+  "fam": "Carcharhinidae",
+  "size": {
+   "en": "TL 150 cm (grows larger)",
+   "mr": "एकूण लांबी १५० सेंमी (अधिक वाढतो)"
+  },
+  "gear": {
+   "en": "Longline, gill net, trawl net",
+   "mr": "लांब गळ, गिलनेट, ट्रॉल"
+  },
+  "q": {
+   "en": [
+    "Very long, wide, paddle-shaped pectoral fins — like wings.",
+    "First dorsal fin large with a rounded, not pointed, tip.",
+    "Dirty-white rounded tips on the dorsal, pectoral and tail fins. Caught in open, deep water."
+   ],
+   "mr": [
+    "खूप लांब, रुंद, वल्ह्यासारखे छातीचे पंख — पंखांसारखे.",
+    "पहिला पाठीचा पंख मोठा व टोक गोलसर, टोकदार नाही.",
+    "पाठीचा, छातीचा व शेपटीचा पंख यांची टोके पांढरट व गोलसर. खोल, मोकळ्या समुद्रात सापडतो."
+   ]
+  },
+  "chars": [
+   "Body robust; snout short and rounded.",
+   "Very large and rounded pectoral fins; first dorsal fin large and rounded.",
+   "Distinctive white tips on the dorsal, pectoral and caudal fins."
+  ],
+  "col": {
+   "en": "Bronze to grey above; white below.",
+   "mr": "वरून कांस्य ते करडा; खालून पांढरा."
+  },
+  "img": [
+   "/img/image17.jpeg"
+  ],
+  "sort": 3
+ },
+ {
+  "id": "mokarran",
+  "grp": "shark",
+  "art": "hammer",
+  "haz": "shark",
+  "en": "Great hammerhead",
+  "mr": "ग्रेट हॅमरहेड (मोठा हातोडा शार्क)",
+  "sci": "Sphyrna mokarran",
+  "fam": "Sphyrnidae",
+  "size": {
+   "en": "TL 6.1 m",
+   "mr": "एकूण लांबी ६.१ मी"
+  },
+  "gear": {
+   "en": "Longline, gill net",
+   "mr": "लांब गळ, गिलनेट"
+  },
+  "q": {
+   "en": [
+    "Front edge of the hammer almost straight, with a notch in the middle.",
+    "First dorsal fin very tall and sickle-shaped — the tallest of the hammerheads.",
+    "Rear edge of the eye clearly in front of the mouth."
+   ],
+   "mr": [
+    "हातोड्याची पुढची कड जवळजवळ सरळ, मधोमध खाच.",
+    "पहिला पाठीचा पंख खूप उंच व विळ्यासारखा — हातोडा शार्कांमध्ये सर्वात उंच.",
+    "डोळ्याची मागची कड तोंडाच्या स्पष्ट पुढे."
+   ]
+  },
+  "chars": [
+   "Head strongly hammer-shaped with a nearly straight anterior margin.",
+   "Posterior margin of the eye well anterior, in front of the mouth.",
+   "Dorsal fin very tall and sickle-shaped; pectoral fins long and falcate; body robust."
+  ],
+  "col": {
+   "en": "Grey to brownish above; white below.",
+   "mr": "वरून करडा ते तपकिरी; खालून पांढरा."
+  },
+  "sim": {
+   "en": "Scalloped hammerhead (Sphyrna lewini) — front edge of the head clearly arched and scalloped with a central notch, dorsal fin lower. It is not in this Schedule I list; confirm against the current Schedule before deciding anything.",
+   "mr": "स्कॅलप्ड हॅमरहेड (Sphyrna lewini) — डोक्याची पुढची कड स्पष्ट कमानदार व खाचयुक्त, पाठीचा पंख कमी उंच. ही प्रजाती या अनुसूची १ यादीत नाही; निर्णयापूर्वी सध्याची अनुसूची तपासा."
+  },
+  "img": [
+   "/img/image18.jpeg",
+   "/img/image20.jpeg",
+   "/img/image19.jpeg"
+  ],
+  "sort": 4
+ },
+ {
+  "id": "zygaena",
+  "grp": "shark",
+  "art": "hammer",
+  "haz": "shark",
+  "en": "Smooth hammerhead",
+  "mr": "स्मूथ हॅमरहेड",
+  "sci": "Sphyrna zygaena",
+  "fam": "Sphyrnidae",
+  "size": {
+   "en": "TL 4 m",
+   "mr": "एकूण लांबी ४ मी"
+  },
+  "gear": {
+   "en": "Longline, gill net",
+   "mr": "लांब गळ, गिलनेट"
+  },
+  "q": {
+   "en": [
+    "Front edge of the hammer broadly arched, smooth — no notch in the middle.",
+    "Narrow-bladed head.",
+    "Body moderately slender; first dorsal tall but not sickle-shaped like the great hammerhead."
+   ],
+   "mr": [
+    "हातोड्याची पुढची कड रुंद कमानदार व गुळगुळीत — मधोमध खाच नाही.",
+    "डोक्याचे पाते अरुंद.",
+    "शरीर बेतास सडपातळ; पहिला पाठीचा पंख उंच पण ग्रेट हॅमरहेडसारखा विळ्यासारखा नाही."
+   ]
+  },
+  "chars": [
+   "Head hammer-shaped but without a central notch.",
+   "Narrow-bladed head; anterior margin broadly arched in adults, without a median indentation.",
+   "First dorsal fin tall; body moderately slender."
+  ],
+  "col": {
+   "en": "Grey to olive above; white below.",
+   "mr": "वरून करडा ते जैतुनी; खालून पांढरा."
+  },
+  "img": [
+   "/img/image22.jpeg",
+   "/img/image21.jpeg"
+  ],
+  "sort": 5
+ },
+ {
+  "id": "blochii",
+  "grp": "shark",
+  "art": "hammer",
+  "haz": "shark",
+  "en": "Winghead shark",
+  "mr": "विंगहेड शार्क",
+  "sci": "Eusphyra blochii",
+  "fam": "Sphyrnidae",
+  "size": {
+   "en": "TL 1.86 m",
+   "mr": "एकूण लांबी १.८६ मी"
+  },
+  "gear": {
+   "en": "Longline, gill net",
+   "mr": "लांब गळ, गिलनेट"
+  },
+  "q": {
+   "en": [
+    "Head extremely wide — almost half the length of the fish.",
+    "Head blades very narrow and wing-like, eyes right at the far ends.",
+    "Body slender; first dorsal very high and strongly curved."
+   ],
+   "mr": [
+    "डोके अत्यंत रुंद — माशाच्या लांबीच्या जवळजवळ निम्मे.",
+    "डोक्याची पाती खूप अरुंद व पंखांसारखी, डोळे अगदी टोकाला.",
+    "शरीर सडपातळ; पहिला पाठीचा पंख खूप उंच व वाकडा."
+   ]
+  },
+  "chars": [
+   "Extremely wide hammer-shaped head; lateral blades of the head very narrow and wing-like.",
+   "Eyes positioned at the far lateral ends; body slender.",
+   "First dorsal fin very high, strongly falcate."
+  ],
+  "col": {
+   "en": "Grey or brown above; white below.",
+   "mr": "वरून करडा किंवा तपकिरी; खालून पांढरा."
+  },
+  "img": [
+   "/img/image23.png"
+  ],
+  "sort": 6
+ },
+ {
+  "id": "cuspidata",
+  "grp": "saw",
+  "art": "saw",
+  "haz": "saw",
+  "en": "Narrow sawfish",
+  "mr": "अरुंद सॉफिश (करवत मासा)",
+  "sci": "Anoxypristis cuspidata",
+  "fam": "Pristidae",
+  "size": {
+   "en": "TL up to about 3.5 m",
+   "mr": "एकूण लांबी सुमारे ३.५ मी पर्यंत"
+  },
+  "gear": {
+   "en": "Trawl net, dol net, gill net",
+   "mr": "ट्रॉल, डोल, गिलनेट"
+  },
+  "q": {
+   "en": [
+    "Saw distinctly narrow and slender.",
+    "No teeth on the quarter of the saw nearest the head.",
+    "Tail fin crescent (lunate) shaped."
+   ],
+   "mr": [
+    "करवत स्पष्टपणे अरुंद व निमुळती.",
+    "डोक्याजवळच्या पहिल्या एक-चतुर्थांश भागावर दात नाहीत.",
+    "शेपटीचा पंख चंद्रकोरीसारखा."
+   ]
+  },
+  "chars": [
+   "Rostral teeth absent on the basal quarter of the saw.",
+   "Rostrum clearly narrower and more slender than in Pristis; rostral teeth smaller and less prominent.",
+   "Caudal fin distinctly lunate."
+  ],
+  "col": {
+   "en": "Grey above, pale below; rostrum pale.",
+   "mr": "वरून करडा, खालून फिकट; करवत फिकट."
+  },
+  "img": [
+   "/img/image33.png",
+   "/img/image37.png",
+   "/img/image38.png"
+  ],
+  "sort": 7
+ },
+ {
+  "id": "pristis",
+  "grp": "saw",
+  "art": "saw",
+  "haz": "saw",
+  "en": "Largetooth sawfish",
+  "mr": "लार्जटूथ सॉफिश",
+  "sci": "Pristis pristis",
+  "fam": "Pristidae",
+  "size": {
+   "en": "TL up to about 5 m",
+   "mr": "एकूण लांबी सुमारे ५ मी पर्यंत"
+  },
+  "gear": {
+   "en": "Gill net, dol net, trawl net",
+   "mr": "गिलनेट, डोल, ट्रॉल"
+  },
+  "q": {
+   "en": [
+    "First dorsal fin starts in front of the pelvic fins.",
+    "Tail fin has a small but clear lower lobe.",
+    "Saw broad with large, well-spaced teeth. Enters estuaries and rivers."
+   ],
+   "mr": [
+    "पहिला पाठीचा पंख ओटीपोटाच्या पंखांच्या पुढे सुरू होतो.",
+    "शेपटीच्या पंखाला लहान पण स्पष्ट खालचे टोक.",
+    "करवत रुंद, दात मोठे व अंतरावर. खाड्या व नद्यांत शिरतो."
+   ]
+  },
+  "chars": [
+   "First dorsal-fin origin anterior to the pelvic-fin origin.",
+   "A small but defined lower lobe on the caudal fin.",
+   "Rostral teeth large and comparatively few."
+  ],
+  "col": {
+   "en": "Grey to olive brown above; pale below.",
+   "mr": "वरून करडा ते जैतुनी तपकिरी; खालून फिकट."
+  },
+  "img": [
+   "/img/image33.png",
+   "/img/image36.png"
+  ],
+  "sort": 8
+ },
+ {
+  "id": "zijsron",
+  "grp": "saw",
+  "art": "saw",
+  "haz": "saw",
+  "en": "Green sawfish",
+  "mr": "ग्रीन सॉफिश",
+  "sci": "Pristis zijsron",
+  "fam": "Pristidae",
+  "size": {
+   "en": "TL up to about 7 m",
+   "mr": "एकूण लांबी सुमारे ७ मी पर्यंत"
+  },
+  "gear": {
+   "en": "Gill net, dol net, trawl net",
+   "mr": "गिलनेट, डोल, ट्रॉल"
+  },
+  "q": {
+   "en": [
+    "First dorsal fin starts above the middle of the pelvic-fin base.",
+    "Saw long and slender with many small teeth.",
+    "Widespread in the Indo-West Pacific — the sawfish most likely on this coast."
+   ],
+   "mr": [
+    "पहिला पाठीचा पंख ओटीपोटाच्या पंखाच्या तळाच्या मधावर सुरू होतो.",
+    "करवत लांब व निमुळती, अनेक बारीक दात.",
+    "इंडो-पश्चिम प्रशांत भागात व्यापक — या किनाऱ्यावर सर्वाधिक शक्यता."
+   ]
+  },
+  "chars": [
+   "Origin of the first dorsal fin located above the centre of the pelvic-fin base.",
+   "Rostrum long and slender with numerous, closely spaced teeth.",
+   "Widespread in the Indo-West Pacific."
+  ],
+  "col": {
+   "en": "Greenish brown to olive above; pale below.",
+   "mr": "वरून हिरवट तपकिरी ते जैतुनी; खालून फिकट."
+  },
+  "img": [
+   "/img/image33.png",
+   "/img/image38.png"
+  ],
+  "sort": 9
+ },
+ {
+  "id": "clavata",
+  "grp": "saw",
+  "art": "saw",
+  "haz": "saw",
+  "en": "Dwarf sawfish",
+  "mr": "ड्वार्फ सॉफिश",
+  "sci": "Pristis clavata",
+  "fam": "Pristidae",
+  "size": {
+   "en": "TL up to about 3 m",
+   "mr": "एकूण लांबी सुमारे ३ मी पर्यंत"
+  },
+  "gear": {
+   "en": "Gill net, dol net, trawl net",
+   "mr": "गिलनेट, डोल, ट्रॉल"
+  },
+  "q": {
+   "en": [
+    "Smallest of the Pristis sawfishes.",
+    "Saw comparatively short.",
+    "First dorsal fin starts slightly behind the origin of the pelvic fins."
+   ],
+   "mr": [
+    "Pristis करवत माशांमध्ये सर्वात लहान.",
+    "करवत तुलनेने आखूड.",
+    "पहिला पाठीचा पंख ओटीपोटाच्या पंखांच्या सुरुवातीच्या थोडा मागे सुरू होतो."
+   ]
+  },
+  "chars": [
+   "Smallest of the Pristis species.",
+   "Rostrum shorter than in congeners.",
+   "Origin of the first dorsal fin slightly posterior to the origin of the pelvic fins."
+  ],
+  "col": {
+   "en": "Grey brown above; pale below.",
+   "mr": "वरून करडा तपकिरी; खालून फिकट."
+  },
+  "img": [
+   "/img/image33.png"
+  ],
+  "sort": 10
+ },
+ {
+  "id": "pectinata",
+  "grp": "saw",
+  "art": "saw",
+  "haz": "saw",
+  "en": "Smalltooth sawfish",
+  "mr": "स्मॉलटूथ सॉफिश",
+  "sci": "Pristis pectinata",
+  "fam": "Pristidae",
+  "size": {
+   "en": "TL up to about 5 m",
+   "mr": "एकूण लांबी सुमारे ५ मी पर्यंत"
+  },
+  "gear": {
+   "en": "Gill net, trawl net (Atlantic)",
+   "mr": "गिलनेट, ट्रॉल (अटलांटिक)"
+  },
+  "q": {
+   "en": [
+    "First dorsal fin starts above or behind the pelvic fins.",
+    "Saw comparatively shorter than in the green sawfish.",
+    "Atlantic species — not expected in Indian waters. Any suspected record must be verified by CMFRI."
+   ],
+   "mr": [
+    "पहिला पाठीचा पंख ओटीपोटाच्या पंखांवर किंवा मागे सुरू होतो.",
+    "करवत ग्रीन सॉफिशपेक्षा तुलनेने आखूड.",
+    "अटलांटिक प्रजाती — भारतीय पाण्यात अपेक्षित नाही. संशयित नोंद सीएमएफआरआयकडून तपासून घ्या."
+   ]
+  },
+  "chars": [
+   "First dorsal-fin origin positioned above or posterior to the pelvic fins.",
+   "Rostrum relatively shorter than in the green sawfish.",
+   "Distribution confined to the Atlantic."
+  ],
+  "col": {
+   "en": "Grey brown above; pale below.",
+   "mr": "वरून करडा तपकिरी; खालून फिकट."
+  },
+  "img": [
+   "/img/image33.png"
+  ],
+  "sort": 11
+ },
+ {
+  "id": "ancylostoma",
+  "grp": "guitar",
+  "art": "guitar",
+  "haz": "wedge",
+  "en": "Bowmouth guitarfish",
+  "mr": "बो-माउथ गिटार मासा",
+  "sci": "Rhina ancylostoma",
+  "fam": "Rhinidae",
+  "size": {
+   "en": "TL 2.7 m",
+   "mr": "एकूण लांबी २.७ मी"
+  },
+  "gear": {
+   "en": "Trawl net, dol net, gill net",
+   "mr": "ट्रॉल, डोल, गिलनेट"
+  },
+  "q": {
+   "en": [
+    "Snout broad and semi-circular — not bottle-shaped.",
+    "Mouth strongly wavy, like a bow.",
+    "Heavy ridges of large thorns on the back, over the eyes and on the shoulders."
+   ],
+   "mr": [
+    "नाक रुंद व अर्धवर्तुळाकार — बाटलीसारखे नाही.",
+    "तोंड जोरदार नागमोडी, धनुष्यासारखे.",
+    "पाठीवर, डोळ्यांवर व खांद्यावर मोठ्या काट्यांच्या जाड कडा."
+   ]
+  },
+  "chars": [
+   "Head depressed, snout broad and semi-circular. Spiracles large; mouth deeply undulated.",
+   "Heavy ridges with greatly enlarged denticles on the back, over the eyes and spiracles, and on the scapular region."
+  ],
+  "col": {
+   "en": "Grey above, white below, numerous white spots on fins, body and tail; black spots on the head and shoulders.",
+   "mr": "वरून करडा, खालून पांढरा; पंख, शरीर व शेपटीवर अनेक पांढरे ठिपके; डोके व खांद्यावर काळे ठिपके."
+  },
+  "img": [
+   "/img/image43.jpeg",
+   "/img/image44.jpeg"
+  ],
+  "sort": 12
+ },
+ {
+  "id": "djiddensis",
+  "grp": "guitar",
+  "art": "guitar",
+  "haz": "wedge",
+  "en": "Giant guitarfish / whitespotted wedgefish",
+  "mr": "जायंट गिटार मासा",
+  "sci": "Rhynchobatus djiddensis",
+  "fam": "Rhinidae",
+  "size": {
+   "en": "TL 3.1 m",
+   "mr": "एकूण लांबी ३.१ मी"
+  },
+  "gear": {
+   "en": "Trawl net, dol net, gill net",
+   "mr": "ट्रॉल, डोल, गिलनेट"
+  },
+  "q": {
+   "en": [
+    "Bottle-shaped snout.",
+    "One prominent black spot on each pectoral fin, ringed by 4–5 white spots.",
+    "Small thorns on the back and around the eye."
+   ],
+   "mr": [
+    "बाटलीसारखे नाक.",
+    "प्रत्येक छातीच्या पंखावर एक ठळक काळा ठिपका, त्याभोवती ४–५ पांढरे ठिपके.",
+    "पाठीवर व डोळ्याभोवती बारीक काटे."
+   ]
+  },
+  "chars": [
+   "Large wedgefish with a bottle-shaped snout. Small thorns on the back and around the eye.",
+   "Prominent black spot on each pectoral fin surrounded by 4–5 white spots.",
+   "First dorsal-fin origin about opposite the pelvic fins."
+  ],
+  "col": {
+   "en": "Olive green dorsally with a dense pattern of white spots, white ventrally. Dark bands between the eyes and spiracles in juveniles.",
+   "mr": "वरून जैतुनी हिरवा, दाट पांढऱ्या ठिपक्यांची रचना; खालून पांढरा. पिल्लांमध्ये डोळे व श्वासरंध्रांमध्ये गडद पट्टे."
+  },
+  "img": [
+   "/img/image40.png",
+   "/img/image41.jpeg"
+  ],
+  "sort": 13
+ },
+ {
+  "id": "australiae",
+  "grp": "guitar",
+  "art": "guitar",
+  "haz": "wedge",
+  "en": "Bottlenose wedgefish",
+  "mr": "बॉटलनोज वेजफिश",
+  "sci": "Rhynchobatus australiae",
+  "fam": "Rhinidae",
+  "size": {
+   "en": "TL 3 m",
+   "mr": "एकूण लांबी ३ मी"
+  },
+  "gear": {
+   "en": "Bottom trawl, gill net",
+   "mr": "तळ ट्रॉल, गिलनेट"
+  },
+  "q": {
+   "en": [
+    "Bottle-shaped snout.",
+    "A line of 3 white spots in front of the black pectoral spot, and 2 white spots below it.",
+    "First dorsal fin sickle-shaped, starting slightly behind the pelvic-fin origin. Black spot fades in large adults."
+   ],
+   "mr": [
+    "बाटलीसारखे नाक.",
+    "काळ्या ठिपक्याच्या पुढे ३ पांढऱ्या ठिपक्यांची ओळ व खाली २ पांढरे ठिपके.",
+    "पहिला पाठीचा पंख विळ्यासारखा, ओटीपोटाच्या पंखाच्या थोडा मागे सुरू. मोठ्या माशांत काळा ठिपका फिकट होतो."
+   ]
+  },
+  "chars": [
+   "Large wedgefish with a bottle-shaped snout. First dorsal fin falcate, origin slightly posterior to the pelvic-fin origin.",
+   "Black spot on each pectoral fin in juveniles, becoming faint or absent in large adults.",
+   "A line of 3 white spots usually anterior to the black pectoral spot, with 2 white spots below. Caudal fin deeply concave."
+  ],
+  "col": {
+   "en": "Grey to brown above with white spots; white below.",
+   "mr": "वरून करडा ते तपकिरी, पांढरे ठिपके; खालून पांढरा."
+  },
+  "img": [
+   "/img/image39.jpeg"
+  ],
+  "sort": 14
+ },
+ {
+  "id": "laevis",
+  "grp": "guitar",
+  "art": "guitar",
+  "haz": "wedge",
+  "en": "Smoothnose wedgefish",
+  "mr": "स्मूथनोज वेजफिश",
+  "sci": "Rhynchobatus laevis",
+  "fam": "Rhinidae",
+  "size": {
+   "en": "TL 3 m",
+   "mr": "एकूण लांबी ३ मी"
+  },
+  "gear": {
+   "en": "Trawl net, dol net, gill net",
+   "mr": "ट्रॉल, डोल, गिलनेट"
+  },
+  "q": {
+   "en": [
+    "Bottle-shaped snout, smooth — no thorns around the eye.",
+    "Black pectoral spot ringed by 4–5 white spots.",
+    "Spiracle with two skin folds, the outer slightly larger; spot pattern before the dorsal fin does not reach the midline."
+   ],
+   "mr": [
+    "बाटलीसारखे नाक, गुळगुळीत — डोळ्याभोवती काटे नाहीत.",
+    "काळ्या ठिपक्याभोवती ४–५ पांढरे ठिपके.",
+    "श्वासरंध्रावर कातडीच्या दोन घड्या, बाहेरची थोडी मोठी; पाठीच्या पंखाआधीची ठिपक्यांची रचना मध्यरेषेपर्यंत पोहोचत नाही."
+   ]
+  },
+  "chars": [
+   "Large wedgefish with a bottle-shaped snout. Prominent black spot on each pectoral fin surrounded by 4–5 white spots.",
+   "Spiracle with two skin folds, the outer slightly larger than the inner.",
+   "Pre-dorsal spot pattern not reaching the midline between the pectoral markings."
+  ],
+  "col": {
+   "en": "Greyish dorsally in the young, brown in adults; white ventrally.",
+   "mr": "पिल्लांमध्ये वरून करडट, मोठ्यांमध्ये तपकिरी; खालून पांढरा."
+  },
+  "img": [
+   "/img/image42.png"
+  ],
+  "sort": 15
+ },
+ {
+  "id": "thouin",
+  "grp": "guitar",
+  "art": "guitar",
+  "haz": "wedge",
+  "en": "Clubnose guitarfish",
+  "mr": "क्लबनोज गिटार मासा",
+  "sci": "Glaucostegus thouin",
+  "fam": "Glaucostegidae",
+  "size": {
+   "en": "TL 3 m",
+   "mr": "एकूण लांबी ३ मी"
+  },
+  "gear": {
+   "en": "Bottom trawl, gill net",
+   "mr": "तळ ट्रॉल, गिलनेट"
+  },
+  "q": {
+   "en": [
+    "Large wedge-shaped disc, strongly flattened body.",
+    "Snout long with a swollen, club-like tip projecting well forward.",
+    "Plain yellow or brown above — no spots or blotches at all."
+   ],
+   "mr": [
+    "मोठा पाचरीसारखा डिस्क, शरीर खूप चपटे.",
+    "नाक लांब, टोक फुगीर व गोलसर, बरेच पुढे आलेले.",
+    "वरून एकसारखा पिवळा किंवा तपकिरी — ठिपके किंवा डाग नाहीत."
+   ]
+  },
+  "chars": [
+   "Large guitarfish with a flattened, large wedge-shaped disc; strongly depressed trunk.",
+   "Snout elongated with a bulbous tip, projecting well forward. Denticles along the entire length of the back.",
+   "Spiracular folds short and widely separated; dorsal fins closely located, interspace 2–2.5 times the first dorsal-fin base length.",
+   "Dorsal surface uniformly yellow or brown without blotches or spots; fin margins pale, snout margins translucent, snout tip greyish; disc white ventrally."
+  ],
+  "col": {
+   "en": "Greyish brown above; pale below.",
+   "mr": "वरून करडा तपकिरी; खालून फिकट."
+  },
+  "note": {
+   "en": "The source training slide gives the common name of this species as “bottlenose wedgefish”, which is the accepted name of Rhynchobatus australiae. Verify the common name against the notified Schedule before printing any material.",
+   "mr": "मूळ प्रशिक्षण स्लाइडवर या प्रजातीचे सामान्य नाव “bottlenose wedgefish” असे दिले आहे, जे Rhynchobatus australiae चे मान्यताप्राप्त नाव आहे. साहित्य छापण्यापूर्वी अधिसूचित अनुसूचीशी नाव तपासा."
+  },
+  "img": [
+   "/img/image45.jpeg"
+  ],
+  "sort": 16
+ },
+ {
+  "id": "obtusus",
+  "grp": "guitar",
+  "art": "guitar",
+  "haz": "wedge",
+  "en": "Widenose guitarfish",
+  "mr": "वाइडनोज गिटार मासा",
+  "sci": "Glaucostegus obtusus",
+  "fam": "Glaucostegidae",
+  "size": {
+   "en": "TL 93 cm",
+   "mr": "एकूण लांबी ९३ सेंमी"
+  },
+  "gear": {
+   "en": "Bottom trawl, gill net",
+   "mr": "तळ ट्रॉल, गिलनेट"
+  },
+  "q": {
+   "en": [
+    "Small — under one metre.",
+    "Snout short and broadly triangular, not long or club-tipped.",
+    "Plain grey or grey-brown, no spots; enlarged thorns on the back and around the eye."
+   ],
+   "mr": [
+    "लहान — एक मीटरपेक्षा कमी.",
+    "नाक आखूड व रुंद त्रिकोणी, लांब किंवा फुगीर टोक नाही.",
+    "एकसारखा करडा किंवा करडा-तपकिरी, ठिपके नाहीत; पाठीवर व डोळ्याभोवती मोठे काटे."
+   ]
+  },
+  "chars": [
+   "Small guitarfish with a flattened, broad shovel-shaped disc; strongly depressed trunk.",
+   "Snout short and broadly triangular. Denticles enlarged on the back, with thorns on the snout tip and around the orbit.",
+   "One small spiracular fold; nasal flaps barely penetrating into the interdorsal space; dorsal fins short and closely located.",
+   "Dorsal surface uniformly grey or grey brown, white ventrally; fin margins pale, snout translucent."
+  ],
+  "col": {
+   "en": "Brownish above; pale below.",
+   "mr": "वरून तपकिरट; खालून फिकट."
+  },
+  "img": [
+   "/img/image46.jpeg"
+  ],
+  "sort": 17
+ },
+ {
+  "id": "birostris",
+  "grp": "manta",
+  "art": "manta",
+  "haz": "manta",
+  "en": "Giant manta ray",
+  "mr": "जायंट मांटा पाकट",
+  "sci": "Mobula birostris (Manta birostris)",
+  "fam": "Mobulidae",
+  "size": {
+   "en": "Disc width 7.1 m",
+   "mr": "डिस्क रुंदी ७.१ मी"
+  },
+  "gear": {
+   "en": "Trawl net, gill net",
+   "mr": "ट्रॉल, गिलनेट"
+  },
+  "q": {
+   "en": [
+    "Two long horn-like flaps at the front of a very broad head.",
+    "Mouth at the very front of the head (terminal).",
+    "Black above with white shoulder patches that together look like a letter T."
+   ],
+   "mr": [
+    "खूप रुंद डोक्याच्या पुढे शिंगांसारखे दोन लांब लोब.",
+    "तोंड डोक्याच्या अगदी पुढच्या टोकाला.",
+    "वरून काळा; खांद्यावरचे पांढरे ठिपके मिळून इंग्रजी T अक्षरासारखे दिसतात."
+   ]
+  },
+  "chars": [
+   "Giant ray with an extremely broad head and long anterior horns or flaps; disc width about 2.2 times its length.",
+   "Mouth terminal, very broad; cephalic fins long and uncoloured; tail slender and whip-like, shorter than the disc length.",
+   "Stinging spine mostly encased in a calcified mass at the tail base.",
+   "White shoulder markings forming a black ‘T’ shape."
+  ],
+  "col": {
+   "en": "Dorsal surface black to dark brown with conspicuous white shoulder patches; ventral surface mostly cream to white (sometimes almost completely black) with dark spots or patches mainly on the abdomen, between the gills; posterior gill slits often with black flaring.",
+   "mr": "वरून काळा ते गडद तपकिरी, खांद्यावर ठळक पांढरे ठिपके; खालून बहुतांश क्रीम ते पांढरा (कधी जवळजवळ पूर्ण काळा), पोटावर गडद ठिपके; मागच्या कल्ल्यांच्या फटींभोवती काळसर."
+  },
+  "img": [
+   "/img/image47.jpeg",
+   "/img/image48.jpeg"
+  ],
+  "sort": 18
+ },
+ {
+  "id": "alfredi",
+  "grp": "manta",
+  "art": "manta",
+  "haz": "manta",
+  "en": "Reef manta ray",
+  "mr": "रीफ मांटा पाकट",
+  "sci": "Mobula alfredi",
+  "fam": "Mobulidae",
+  "size": {
+   "en": "Disc width about 5.5 m",
+   "mr": "डिस्क रुंदी सुमारे ५.५ मी"
+  },
+  "gear": {
+   "en": "Gill net, trawl net",
+   "mr": "गिलनेट, ट्रॉल"
+  },
+  "q": {
+   "en": [
+    "Horn-like head lobes meeting opposite the centre of the mouth; mouth at the front.",
+    "White marking on the black back shaped like a letter Y, running back towards the dorsal fin.",
+    "No hard calcified lump behind the dorsal fin; mouth pale to white."
+   ],
+   "mr": [
+    "डोक्यावरील शिंगासारखे लोब तोंडाच्या मधाच्या समोर येतात; तोंड पुढे.",
+    "काळ्या पाठीवरील पांढरी खूण इंग्रजी Y अक्षरासारखी, पाठीच्या पंखाकडे जाणारी.",
+    "पाठीच्या पंखामागे कडक चुनखडीचा गोळा नाही; तोंड फिकट ते पांढरे."
+   ]
+  },
+  "chars": [
+   "Large devil ray with a broad rhomboidal wing-like disc; anterior margins slightly convex to straight, posterior margin curved.",
+   "Mouth terminal, very broad, 14–16 % of disc width; broad head with long cephalic lobes meeting opposite the centre of the mouth.",
+   "Tail slender, whip-like and slightly depressed; no spine or calcified structure behind the dorsal fin.",
+   "Dorsal disc black with a whitish Y-shaped marking from the dorso-anterior edge of the disc, near the head, extending to the dorsal fin; spots between the branchial gill slits; pale colouration on the pectoral-fin tips; mouth pale to white."
+  ],
+  "col": {
+   "en": "Dark grey to black above; white below.",
+   "mr": "वरून गडद करडा ते काळा; खालून पांढरा."
+  },
+  "img": [
+   "/img/image49.jpeg"
+  ],
+  "sort": 19
+ },
+ {
+  "id": "tarapacana",
+  "grp": "manta",
+  "art": "manta",
+  "haz": "manta",
+  "en": "Chilean devil ray",
+  "mr": "चिलीयन डेव्हिल पाकट",
+  "sci": "Mobula tarapacana",
+  "fam": "Mobulidae",
+  "size": {
+   "en": "Disc width 3.7 m",
+   "mr": "डिस्क रुंदी ३.७ मी"
+  },
+  "gear": {
+   "en": "Gill net, pelagic trawl",
+   "mr": "गिलनेट, मध्यजल ट्रॉल"
+  },
+  "q": {
+   "en": [
+    "Mouth is underneath the head, not at the front — the main difference from the mantas.",
+    "Wings strongly sickle-shaped with a deeply concave rear edge.",
+    "Olive-green to brown above, with a strong bony ridge along the middle of the back."
+   ],
+   "mr": [
+    "तोंड डोक्याखाली, पुढे नाही — मांटापेक्षा हा मुख्य फरक.",
+    "पंख जोरदार विळ्यासारखे, मागची कड खोल आत वळलेली.",
+    "वरून जैतुनी हिरवा ते तपकिरी; पाठीच्या मधोमध मजबूत हाडाची कड."
+   ]
+  },
+  "chars": [
+   "Medium-sized devil ray with a broad, elongate and strongly falcate disc; distinctly concave, crescent-shaped pectoral fins; elongated pelvic area.",
+   "Broad and sub-terminal (ventral) mouth. Slit-like spiracles located above the edge of the disc, under a distinct ridge.",
+   "Strong bony ridge along the dorsal midline. Tail whip-like and short; dorsal fin at the base of the tail, with an elongated depression behind it and no spine.",
+   "Distinctive bicoloured gill rakers."
+  ],
+  "col": {
+   "en": "Dorsal surface uniform greyish green to brown; dorsal fin plain, without a white tip. Ventral surface white above and shaded grey below, often with a dark patch extending from the cephalic fins along the gill area.",
+   "mr": "वरून एकसारखा करडट हिरवा ते तपकिरी; पाठीचा पंख साधा, टोक पांढरे नाही. खालून वरचा भाग पांढरा, खालचा करडट; डोक्याच्या लोबपासून कल्ल्यांपर्यंत अनेकदा गडद डाग."
+  },
+  "img": [
+   "/img/image50.jpeg"
+  ],
+  "sort": 20
+ },
+ {
+  "id": "maculatus",
+  "grp": "eagle",
+  "art": "eagle",
+  "haz": "ray_ns",
+  "en": "Mottled eagle ray",
+  "mr": "मॉटल्ड ईगल पाकट",
+  "sci": "Aetomylaeus maculatus",
+  "fam": "Myliobatidae",
+  "size": {
+   "en": "Disc width 100 cm",
+   "mr": "डिस्क रुंदी १०० सेंमी"
+  },
+  "gear": {
+   "en": "Bottom trawl, gill net",
+   "mr": "तळ ट्रॉल, गिलनेट"
+  },
+  "q": {
+   "en": [
+    "Diamond disc with a single bluntly pointed snout lobe.",
+    "Many white spots on the rear part of the back.",
+    "Very long tail, about 6 times the disc length — and no sting."
+   ],
+   "mr": [
+    "हिऱ्याच्या आकाराचा डिस्क, नाकाचा एकच बोथट टोकदार लोब.",
+    "पाठीच्या मागच्या भागावर अनेक पांढरे ठिपके.",
+    "शेपटी खूप लांब, डिस्कच्या लांबीच्या सुमारे ६ पट — आणि काटा नाही."
+   ]
+  },
+  "chars": [
+   "Medium-sized eagle ray with a rhomboid disc. Snout bluntly pointed and unilobed.",
+   "Fleshy ridge on the side of the head not connected to the edge of the disc.",
+   "Spiracle large, not visible from above; edge of the nasal curtain near the mouth almost straight.",
+   "Dorsal fin small, posterior margin upright, its origin slightly posterior to the pelvic-fin insertion. Tail about 6 times the disc length, indistinctly banded brown; sting absent."
+  ],
+  "col": {
+   "en": "Brown to greenish brown above with numerous white spots posteriorly; whitish below.",
+   "mr": "वरून तपकिरी ते हिरवट तपकिरी, मागच्या भागावर अनेक पांढरे ठिपके; खालून पांढरट."
+  },
+  "img": [
+   "/img/image51.png"
+  ],
+  "sort": 21
+ },
+ {
+  "id": "milvus",
+  "grp": "eagle",
+  "art": "eagle",
+  "haz": "ray_ns",
+  "en": "Kite eagle ray",
+  "mr": "काइट ईगल पाकट",
+  "sci": "Aetomylaeus milvus",
+  "fam": "Myliobatidae",
+  "size": {
+   "en": "Disc width 123 cm",
+   "mr": "डिस्क रुंदी १२३ सेंमी"
+  },
+  "gear": {
+   "en": "Bottom trawl, gill net",
+   "mr": "तळ ट्रॉल, गिलनेट"
+  },
+  "q": {
+   "en": [
+    "Disc much wider than long; head flattened with a clear snout lobe.",
+    "Yellowish cross-bands across the back, with white spots along the rear edges.",
+    "No sting on the tail."
+   ],
+   "mr": [
+    "डिस्क लांबीपेक्षा खूप रुंद; डोके चपटे, नाकाचा स्पष्ट लोब.",
+    "पाठीवर पिवळसर आडवे पट्टे, मागच्या कडांवर पांढरे ठिपके.",
+    "शेपटीवर काटा नाही."
+   ]
+  },
+  "chars": [
+   "Medium-sized eagle ray. Disc much wider than long; head flattened dorsally with a prominent rostral lobe.",
+   "Fleshy ridge on the side of the head not connected to the edge of the pectoral disc; edge of the nasal curtain almost straight.",
+   "Dorsal fin small, origin just behind the pelvic-fin insertion; tail spine absent."
+  ],
+  "col": {
+   "en": "Greenish brown above with yellowish transverse bands and white spots along the posterior margins; white below.",
+   "mr": "वरून हिरवट तपकिरी, पिवळसर आडवे पट्टे व मागच्या कडांवर पांढरे ठिपके; खालून पांढरा."
+  },
+  "img": [
+   "/img/image52.jpeg"
+  ],
+  "sort": 22
+ },
+ {
+  "id": "vespertilio",
+  "grp": "eagle",
+  "art": "eagle",
+  "haz": "ray_ns",
+  "en": "Ornate eagle ray",
+  "mr": "ऑर्नेट ईगल पाकट",
+  "sci": "Aetomylaeus vespertilio",
+  "fam": "Myliobatidae",
+  "size": {
+   "en": "Disc width 300 cm",
+   "mr": "डिस्क रुंदी ३०० सेंमी"
+  },
+  "gear": {
+   "en": "Bottom trawl, gill net",
+   "mr": "तळ ट्रॉल, गिलनेट"
+  },
+  "q": {
+   "en": [
+    "Very large and very wide disc — up to 3 m across.",
+    "Back covered with a dark network of lines and rings, like a woven pattern.",
+    "Long projecting snout lobe; no sting on the tail."
+   ],
+   "mr": [
+    "खूप मोठा व खूप रुंद डिस्क — ३ मीटरपर्यंत.",
+    "पाठीवर गडद रेषा व वर्तुळांची जाळीदार नक्षी.",
+    "नाकाचा लांब पुढे आलेला लोब; शेपटीवर काटा नाही."
+   ]
+  },
+  "chars": [
+   "Large eagle ray with a very wide disc. Prominent head with a long, projected rostral lobe; spiracles large, lateral on the head, not visible dorsally.",
+   "Edge of the nasal curtain almost straight.",
+   "Tail with a small dorsal fin, origin behind the pelvic-fin insertion; tail spine absent."
+  ],
+  "col": {
+   "en": "Brown to bluish grey above with black or dark transverse lines forming a pattern anteriorly; lower half of the disc and pelvic fins spotted white; pale below.",
+   "mr": "वरून तपकिरी ते निळसर करडा, पुढच्या भागात काळ्या-गडद आडव्या रेषांची नक्षी; डिस्कचा खालचा अर्धा भाग व ओटीपोटाचे पंख पांढऱ्या ठिपक्यांचे; खालून फिकट."
+  },
+  "img": [
+   "/img/image53.png"
+  ],
+  "sort": 23
+ },
+ {
+  "id": "fluviatilis",
+  "grp": "whip",
+  "art": "ray",
+  "haz": "ray",
+  "en": "Ganges whipray",
+  "mr": "गंगा व्हिपरे",
+  "sci": "Himantura fluviatilis",
+  "fam": "Dasyatidae",
+  "size": {
+   "en": "Disc width 100 cm",
+   "mr": "डिस्क रुंदी १०० सेंमी"
+  },
+  "gear": {
+   "en": "Bottom trawl, gill net",
+   "mr": "तळ ट्रॉल, गिलनेट"
+  },
+  "q": {
+   "en": [
+    "Diamond-shaped disc with a pointed snout.",
+    "Very long whip-like tail carrying a venomous sting.",
+    "Smooth back, plain brown. Estuaries, creeks and river mouths."
+   ],
+   "mr": [
+    "हिऱ्याच्या आकाराचा डिस्क, नाक टोकदार.",
+    "खूप लांब चाबकासारखी शेपटी, त्यावर विषारी काटा.",
+    "पाठ गुळगुळीत, एकसारखी तपकिरी. खाड्या, खाजण व नदीमुख."
+   ]
+  },
+  "chars": [
+   "Disc diamond-shaped; snout pointed.",
+   "Tail very long, with a venomous spine.",
+   "Dorsal surface smooth."
+  ],
+  "col": {
+   "en": "Brown above; pale below.",
+   "mr": "वरून तपकिरी; खालून फिकट."
+  },
+  "img": [
+   "/img/image54.jpeg"
+  ],
+  "sort": 24
+ },
+ {
+  "id": "polylepis",
+  "grp": "whip",
+  "art": "ray",
+  "haz": "ray",
+  "en": "Giant freshwater stingray",
+  "mr": "जायंट फ्रेशवॉटर पाकट",
+  "sci": "Urogymnus polylepis",
+  "fam": "Dasyatidae",
+  "size": {
+   "en": "Disc width 200 cm",
+   "mr": "डिस्क रुंदी २०० सेंमी"
+  },
+  "gear": {
+   "en": "Bottom trawl, gill net",
+   "mr": "तळ ट्रॉल, गिलनेट"
+  },
+  "q": {
+   "en": [
+    "Very large disc — can be 2 m across.",
+    "Broad snout, not sharply pointed.",
+    "Long whip-like tail with a venomous sting; body smooth. Rivers and estuaries."
+   ],
+   "mr": [
+    "डिस्क खूप मोठा — २ मीटरपर्यंत रुंद.",
+    "नाक रुंद, तीव्र टोकदार नाही.",
+    "लांब चाबकासारखी शेपटी, विषारी काटा; शरीर गुळगुळीत. नद्या व खाड्या."
+   ]
+  },
+  "chars": [
+   "Very large disc; snout broad.",
+   "Tail long and whip-like, with a venomous spine.",
+   "Body smooth."
+  ],
+  "col": {
+   "en": "Brownish grey above; pale below.",
+   "mr": "वरून तपकिरट करडा; खालून फिकट."
+  },
+  "img": [
+   "/img/image55.jpeg"
+  ],
+  "sort": 25
+ },
+ {
+  "id": "asperrimus",
+  "grp": "whip",
+  "art": "ray",
+  "haz": "ray_ns",
+  "en": "Porcupine ray",
+  "mr": "पॉर्क्युपाइन पाकट",
+  "sci": "Urogymnus asperrimus",
+  "fam": "Dasyatidae",
+  "size": {
+   "en": "Disc width 115 cm",
+   "mr": "डिस्क रुंदी ११५ सेंमी"
+  },
+  "gear": {
+   "en": "Bottom trawl, gill net",
+   "mr": "तळ ट्रॉल, गिलनेट"
+  },
+  "q": {
+   "en": [
+    "Disc almost round, not diamond-shaped.",
+    "Back rough and prickly with short thorns all over the middle of the disc.",
+    "Short tail — about as long as the disc — with no sting and no fin folds; tail tip blackish."
+   ],
+   "mr": [
+    "डिस्क जवळजवळ गोल, हिऱ्याच्या आकाराचा नाही.",
+    "पाठ खरखरीत व काटेरी, डिस्कच्या मध्यभागी सर्वत्र आखूड काटे.",
+    "शेपटी आखूड — डिस्कच्या लांबीएवढी — काटा नाही व घड्या नाहीत; शेपटीचे टोक काळसर."
+   ]
+  },
+  "chars": [
+   "Large stingray with a sub-circular disc.",
+   "Dorsal surface rough and prickly, with short thorns covering the entire central disc and extending onto the upper tail.",
+   "Short tail, length equal to the disc length, without fin folds or spines. Base of the tail narrow, rounded in cross-section."
+  ],
+  "col": {
+   "en": "Disc light grey or whitish above, white below; tail tip blackish.",
+   "mr": "डिस्क वरून फिकट करडा किंवा पांढरट, खालून पांढरा; शेपटीचे टोक काळसर."
+  },
+  "img": [
+   "/img/image56.jpeg"
+  ],
+  "sort": 26
+ },
+ {
+  "id": "lanceolatus",
+  "grp": "bony",
+  "art": "grouper",
+  "haz": "grouper",
+  "en": "Giant grouper",
+  "mr": "जायंट ग्रुपर (मोठा गोबरा)",
+  "sci": "Epinephelus lanceolatus",
+  "fam": "Epinephelidae (Serranidae)",
+  "size": {
+   "en": "TL about 2.7 m; over 400 kg",
+   "mr": "एकूण लांबी सुमारे २.७ मी; ४०० किलोपेक्षा जास्त"
+  },
+  "gear": {
+   "en": "Hook and line, trap, trawl, gill net",
+   "mr": "गळ, सापळा, ट्रॉल, गिलनेट"
+  },
+  "q": {
+   "en": [
+    "A true bony fish with scales — not a shark or ray.",
+    "Very large, heavy body with a huge mouth and thick lips.",
+    "Mottled dark and pale blotches; rounded tail and rounded fins."
+   ],
+   "mr": [
+    "खवले असलेला खरा हाडांचा मासा — शार्क किंवा पाकट नाही.",
+    "खूप मोठे, भरदार शरीर; तोंड मोठे व ओठ जाड.",
+    "गडद व फिकट डागांची नक्षी; शेपटी व पंख गोलसर."
+   ]
+  },
+  "chars": [
+   "Largest reef-associated bony fish; body robust and deep, mouth very large.",
+   "Caudal, dorsal and anal fins rounded.",
+   "Juveniles boldly marked with irregular black and yellow blotches; adults becoming dark and mottled."
+  ],
+  "col": {
+   "en": "Dark grey-brown with mottled paler blotches in adults; juveniles yellow with black patches.",
+   "mr": "मोठ्या माशांत गडद करडा-तपकिरी, फिकट डागांची नक्षी; पिल्ले पिवळी, काळे डाग."
+  },
+  "img": [
+   "/img/image6.jpeg"
+  ],
+  "sort": 27
+ }
+]
